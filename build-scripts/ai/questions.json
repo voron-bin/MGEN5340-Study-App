@@ -1,0 +1,5288 @@
+[
+{
+"id": "002a46a0ac",
+"doc": "pdf_drillprogramdesignchalle",
+"title": "Activity: Drill Program Design Challenge (Black Canyon)",
+"page": 3,
+"sec": "Your Task",
+"q": "Where should drilling be focused?",
+"line": "Where should drilling be focused?",
+"ctx": [
+"•",
+"•",
+"•",
+"•"
+]
+},
+{
+"id": "ad40af6491",
+"doc": "pdf_drillprogramdesignchalle",
+"title": "Activity: Drill Program Design Challenge (Black Canyon)",
+"page": 3,
+"sec": "Your Task",
+"q": "How should the 1,500 m budget be allocated?",
+"line": "How should the 1,500 m budget be allocated?",
+"ctx": [
+"•",
+"•",
+"•",
+"Where should drilling be focused?"
+]
+},
+{
+"id": "4c7e668509",
+"doc": "pdf_drillprogramdesignchalle",
+"title": "Activity: Drill Program Design Challenge (Black Canyon)",
+"page": 3,
+"sec": "Your Task",
+"q": "What uncertainty is being addressed?",
+"line": "What uncertainty is being addressed?",
+"ctx": [
+"•",
+"•",
+"Where should drilling be focused?",
+"How should the 1,500 m budget be allocated?"
+]
+},
+{
+"id": "3a0e67c90b",
+"doc": "pdf_drillprogramdesignchalle",
+"title": "Activity: Drill Program Design Challenge (Black Canyon)",
+"page": 3,
+"sec": "Your Task",
+"q": "What project value is being created?",
+"line": "What project value is being created?",
+"ctx": [
+"•",
+"Where should drilling be focused?",
+"How should the 1,500 m budget be allocated?",
+"What uncertainty is being addressed?"
+]
+},
+{
+"id": "c1518a2c1f",
+"doc": "pdf_drillprogramdesignchalle",
+"title": "Activity: Drill Program Design Challenge (Black Canyon)",
+"page": 3,
+"sec": "Your Task",
+"q": "What risks remain?",
+"line": "What risks remain?",
+"ctx": [
+"Where should drilling be focused?",
+"How should the 1,500 m budget be allocated?",
+"What uncertainty is being addressed?",
+"What project value is being created?"
+]
+},
+{
+"id": "c6f0a002e0",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 1,
+"sec": "Overview",
+"q": "Can you determine whether a deposit is ore simply because it contains high grades?",
+"line": "Can you determine whether a deposit is ore simply because it contains high grades?",
+"ctx": [
+"Import drillhole data into an ISIS database.",
+"Examine the imported data in ISIS.",
+"Although this lab is primarily focused on software and data management, keep in mind the",
+"larger question from Module 1:"
+]
+},
+{
+"id": "1f70ac4d74",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 2,
+"sec": "Why Start With the Data?",
+"q": "Which lithology do you think hosts mineralization?",
+"line": "Which lithology do you think hosts mineralization?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "29bf27e26b",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 2,
+"sec": "Why Start With the Data?",
+"q": "Which hole appears most important?",
+"line": "Which hole appears most important?",
+"ctx": [
+"",
+"",
+"",
+"Which lithology do you think hosts mineralization?"
+]
+},
+{
+"id": "b41ec0a4af",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 2,
+"sec": "Why Start With the Data?",
+"q": "Do you think the deposit will ultimately become a Mineral Resource?",
+"line": "Do you think the deposit will ultimately become a Mineral Resource?",
+"ctx": [
+"",
+"",
+"Which lithology do you think hosts mineralization?",
+"Which hole appears most important?"
+]
+},
+{
+"id": "b582387908",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 2,
+"sec": "Why Start With the Data?",
+"q": "Do you think it will become a Mineral Reserve?",
+"line": "Do you think it will become a Mineral Reserve?",
+"ctx": [
+"",
+"Which lithology do you think hosts mineralization?",
+"Which hole appears most important?",
+"Do you think the deposit will ultimately become a Mineral Resource?"
+]
+},
+{
+"id": "b53d4129a4",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 10,
+"sec": "Part H: Define Database Structure",
+"q": "What is an Index?",
+"line": "What is an Index?",
+"ctx": [
+"Pay particular attention to:",
+"1",
+"ID/HOLE",
+"which acts as the database index linking records across multiple tables."
+]
+},
+{
+"id": "b3a40f743c",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 11,
+"sec": "Think About This",
+"q": "What would happen if records from one table could not be matched to records in another?",
+"line": "What would happen if records from one table could not be matched to records in another?",
+"ctx": []
+},
+{
+"id": "63e6d09a58",
+"doc": "pdf_lab1",
+"title": "Lab 1 instructions: Data Familiarization",
+"page": 13,
+"sec": "Reflection",
+"q": "Why does Vulcan need a desurvey method?",
+"line": "1. Why does Vulcan need a desurvey method?",
+"ctx": []
+},
+{
+"id": "15e9c2e980",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 1,
+"sec": "Overview",
+"q": "How should sample weights be selected when estimating grades?",
+"line": "How should sample weights be selected when estimating grades?",
+"ctx": [
+"In previous labs, you defined geological domains, generated composite samples,",
+"constructed block models, estimated grades using inverse distance weighting, evaluated",
+"estimation results, and quantified spatial continuity using variograms.",
+"A critical question remains:"
+]
+},
+{
+"id": "9f23bea4ea",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 1,
+"sec": "Overview",
+"q": "Does a mathematically optimal estimate automatically produce the best resource model?",
+"line": "Does a mathematically optimal estimate automatically produce the best resource model?",
+"ctx": [
+"In this lab, you will perform both Simple Kriging (SK) and Ordinary Kriging (OK) for the Raven",
+"Ridge deposit. You will compare kriging estimates with the inverse distance estimates",
+"created in Lab 8 and evaluate the strengths and limitations of each method.",
+"Throughout this lab, consider the following question:"
+]
+},
+{
+"id": "ae76f532b5",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 2,
+"sec": "Connection to Module 12",
+"q": "How does inverse distance weighting determine sample weights?",
+"line": "How does inverse distance weighting determine sample weights?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "1b266446c7",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 2,
+"sec": "Connection to Module 12",
+"q": "What limitations did Module 10 identify for inverse distance estimation?",
+"line": "What limitations did Module 10 identify for inverse distance estimation?",
+"ctx": [
+"",
+"",
+"",
+"How does inverse distance weighting determine sample weights?"
+]
+},
+{
+"id": "4bf8e8a05c",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 2,
+"sec": "Connection to Module 12",
+"q": "Why might distance alone be insufficient?",
+"line": "Why might distance alone be insufficient?",
+"ctx": [
+"",
+"",
+"How does inverse distance weighting determine sample weights?",
+"What limitations did Module 10 identify for inverse distance estimation?"
+]
+},
+{
+"id": "fd155b61c5",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 2,
+"sec": "Connection to Module 12",
+"q": "How might spatial continuity influence weighting decisions?",
+"line": "How might spatial continuity influence weighting decisions?",
+"ctx": [
+"",
+"How does inverse distance weighting determine sample weights?",
+"What limitations did Module 10 identify for inverse distance estimation?",
+"Why might distance alone be insufficient?"
+]
+},
+{
+"id": "4d396ef4cb",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 3,
+"sec": "Part B: Preparing the Block Model",
+"q": "Why is it important to store estimates from different methods separately?",
+"line": "Why is it important to store estimates from different methods separately?",
+"ctx": [
+"Reflection"
+]
+},
+{
+"id": "0104540f48",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 5,
+"sec": "Block Selection",
+"q": "Why must a stationary mean be supplied?",
+"line": "Why must a stationary mean be supplied?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "bf0f1cb835",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 5,
+"sec": "Block Selection",
+"q": "What assumption is simple kriging making?",
+"line": "What assumption is simple kriging making?",
+"ctx": [
+"",
+"",
+"",
+"Why must a stationary mean be supplied?"
+]
+},
+{
+"id": "25d9975d1a",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 5,
+"sec": "Block Selection",
+"q": "Why might this assumption be problematic?",
+"line": "Why might this assumption be problematic?",
+"ctx": [
+"",
+"",
+"Why must a stationary mean be supplied?",
+"What assumption is simple kriging making?"
+]
+},
+{
+"id": "26d17180cc",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 5,
+"sec": "Part D: Simple Kriging – alt_smk Domain",
+"q": "Why are different stationary means used?",
+"line": "Why are different stationary means used?",
+"ctx": [
+"Run the estimate.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "26ef0e4330",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 5,
+"sec": "Part D: Simple Kriging – alt_smk Domain",
+"q": "What does this suggest about the geological domains?",
+"line": "What does this suggest about the geological domains?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why are different stationary means used?"
+]
+},
+{
+"id": "1d5bc8b810",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 6,
+"sec": "Part E: Ordinary Kriging – rd Domain",
+"q": "Why does ordinary kriging not require a stationary mean?",
+"line": "Why does ordinary kriging not require a stationary mean?",
+"ctx": [
+"Run the estimate.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "b65f8f85c1",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 6,
+"sec": "Part E: Ordinary Kriging – rd Domain",
+"q": "Why is this advantageous in practice?",
+"line": "Why is this advantageous in practice?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why does ordinary kriging not require a stationary mean?"
+]
+},
+{
+"id": "ec76c801eb",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Examine",
+"q": "Do all methods produce identical results?",
+"line": "Do all methods produce identical results?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "685dc7aabf",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Examine",
+"q": "Which method appears most smoothed?",
+"line": "Which method appears most smoothed?",
+"ctx": [
+"",
+"",
+"",
+"Do all methods produce identical results?"
+]
+},
+{
+"id": "aa04e5dc7c",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Examine",
+"q": "Which appears to preserve more variability?",
+"line": "Which appears to preserve more variability?",
+"ctx": [
+"",
+"",
+"Do all methods produce identical results?",
+"Which method appears most smoothed?"
+]
+},
+{
+"id": "823e76a0d1",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Examine",
+"q": "Why might these differences occur?",
+"line": "Why might these differences occur?",
+"ctx": [
+"",
+"Do all methods produce identical results?",
+"Which method appears most smoothed?",
+"Which appears to preserve more variability?"
+]
+},
+{
+"id": "9da3e7683c",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Examine",
+"q": "How do the differences between rd and alt_smk compare with the variability and continuity observations from Lab 9?",
+"line": "continuity observations from Lab 9?",
+"ctx": [
+"Do all methods produce identical results?",
+"Which method appears most smoothed?",
+"Which appears to preserve more variability?",
+"Why might these differences occur?"
+]
+},
+{
+"id": "420e3f3061",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part H: Block Inquiry Comparison",
+"q": "Which estimates are most similar?",
+"line": "Which estimates are most similar?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "326aceb387",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part H: Block Inquiry Comparison",
+"q": "Which differ most?",
+"line": "Which differ most?",
+"ctx": [
+"",
+"",
+"",
+"Which estimates are most similar?"
+]
+},
+{
+"id": "4d08041931",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part I: Understanding Kriging Conceptually",
+"q": "How does kriging use a variogram?",
+"line": "How does kriging use a variogram?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "d4310d8a3a",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part I: Understanding Kriging Conceptually",
+"q": "How does kriging differ from inverse distance weighting?",
+"line": "How does kriging differ from inverse distance weighting?",
+"ctx": [
+"",
+"",
+"",
+"How does kriging use a variogram?"
+]
+},
+{
+"id": "c22693b1f8",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part I: Understanding Kriging Conceptually",
+"q": "How does kriging address redundancy?",
+"line": "How does kriging address redundancy?",
+"ctx": [
+"",
+"",
+"How does kriging use a variogram?",
+"How does kriging differ from inverse distance weighting?"
+]
+},
+{
+"id": "b66716e38d",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 7,
+"sec": "Part I: Understanding Kriging Conceptually",
+"q": "Why might two identical grade estimates have different levels of confidence?",
+"line": "Why might two identical grade estimates have different levels of confidence?",
+"ctx": [
+"How does kriging differ from inverse distance weighting?",
+"How does kriging address redundancy?",
+"Why can kriging assign different weights than IDW even when the same samples are",
+"used?"
+]
+},
+{
+"id": "c0d6b9c700",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 8,
+"sec": "Part J: Professional Resource Modeling Perspective",
+"q": "Which estimate would you defend in a technical report?",
+"line": "Which estimate would you defend in a technical report?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "b04f49dd43",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 8,
+"sec": "Part J: Professional Resource Modeling Perspective",
+"q": "What evidence would support your decision?",
+"line": "What evidence would support your decision?",
+"ctx": [
+"",
+"",
+"",
+"Which estimate would you defend in a technical report?"
+]
+},
+{
+"id": "9951225760",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 8,
+"sec": "Part J: Professional Resource Modeling Perspective",
+"q": "Is a mathematically optimal estimate automatically the best estimate?",
+"line": "Is a mathematically optimal estimate automatically the best estimate?",
+"ctx": [
+"",
+"",
+"Which estimate would you defend in a technical report?",
+"What evidence would support your decision?"
+]
+},
+{
+"id": "afca0b690c",
+"doc": "pdf_lab10",
+"title": "Lab 10 instructions: Kriging",
+"page": 8,
+"sec": "Part J: Professional Resource Modeling Perspective",
+"q": "How does uncertainty influence estimator selection?",
+"line": "How does uncertainty influence estimator selection?",
+"ctx": [
+"",
+"Which estimate would you defend in a technical report?",
+"What evidence would support your decision?",
+"Is a mathematically optimal estimate automatically the best estimate?"
+]
+},
+{
+"id": "4fb1be6ca0",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 1,
+"sec": "Overview",
+"q": "How are resource models transformed into engineering decisions and public disclosures?",
+"line": "How are resource models transformed into engineering decisions and public disclosures?",
+"ctx": [
+"In previous labs, you validated drillhole data, interpreted geological domains, generated",
+"composites, built block models, estimated grades using inverse distance and kriging,",
+"evaluated estimation performance, and quantified spatial continuity using variograms.",
+"You now face the final challenge in the resource modeling workflow:"
+]
+},
+{
+"id": "ca223efdb4",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 1,
+"sec": "Overview",
+"q": "When does a geological model become an engineering and business decision?",
+"line": "When does a geological model become an engineering and business decision?",
+"ctx": [
+"compare estimation methods,",
+"consider resource classification,",
+"evaluate reporting requirements.",
+"Throughout the lab, consider the following question:"
+]
+},
+{
+"id": "3deddf0a83",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 2,
+"sec": "Connection to Module 13",
+"q": "Why are grade estimates alone insufficient for engineering decisions?",
+"line": "Why are grade estimates alone insufficient for engineering decisions?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "42b0a800da",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 2,
+"sec": "Connection to Module 13",
+"q": "What information is required before a resource estimate can be reported?",
+"line": "What information is required before a resource estimate can be reported?",
+"ctx": [
+"",
+"",
+"",
+"Why are grade estimates alone insufficient for engineering decisions?"
+]
+},
+{
+"id": "2d804383bd",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 2,
+"sec": "Connection to Module 13",
+"q": "Why is uncertainty important when communicating resource estimates?",
+"line": "Why is uncertainty important when communicating resource estimates?",
+"ctx": [
+"",
+"",
+"Why are grade estimates alone insufficient for engineering decisions?",
+"What information is required before a resource estimate can be reported?"
+]
+},
+{
+"id": "b3596dc549",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 3,
+"sec": "Sum",
+"q": "Why is density important when calculating tonnage?",
+"line": "Why is density important when calculating tonnage?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "eaa185de5a",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 3,
+"sec": "Sum",
+"q": "Why might weighted averages be necessary?",
+"line": "Why might weighted averages be necessary?",
+"ctx": [
+"",
+"",
+"",
+"Why is density important when calculating tonnage?"
+]
+},
+{
+"id": "d260be06d7",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 3,
+"sec": "Sum",
+"q": "Which variables should not be summed?",
+"line": "Which variables should not be summed?",
+"ctx": [
+"",
+"",
+"Why is density important when calculating tonnage?",
+"Why might weighted averages be necessary?"
+]
+},
+{
+"id": "a2aa09ccfa",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 3,
+"sec": "Sum",
+"q": "Which variables should not be averaged?",
+"line": "Which variables should not be averaged?",
+"ctx": [
+"",
+"Why is density important when calculating tonnage?",
+"Why might weighted averages be necessary?",
+"Which variables should not be summed?"
+]
+},
+{
+"id": "0081262adc",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 5,
+"sec": "Variables",
+"q": "Why is weight by mass appropriate for grade?",
+"line": "Why is weight by mass appropriate for grade?",
+"ctx": [
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "e570c59275",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 5,
+"sec": "Variables",
+"q": "How would the results change if weight by volume were used?",
+"line": "How would the results change if weight by volume were used?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why is weight by mass appropriate for grade?"
+]
+},
+{
+"id": "9e65505086",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "Why do the reserve estimates differ?",
+"line": "Why do the reserve estimates differ?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "2be8e7edc1",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "Which estimator (SK, OK, and IDS) produces the highest average grade?",
+"line": "Which estimator (SK, OK, and IDS) produces the highest average grade?",
+"ctx": [
+"",
+"",
+"",
+"Why do the reserve estimates differ?"
+]
+},
+{
+"id": "2a1627a3a1",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "How might smoothing influence these differences?",
+"line": "How might smoothing influence these differences?",
+"ctx": [
+"",
+"",
+"Why do the reserve estimates differ?",
+"Which estimator (SK, OK, and IDS) produces the highest average grade?"
+]
+},
+{
+"id": "ba60de2a6a",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "Which method (block centroid vs proportional cell evaluation) would generally be more sensitive to boundary effects?",
+"line": "more sensitive to boundary effects?",
+"ctx": [
+"",
+"Why do the reserve estimates differ?",
+"Which estimator (SK, OK, and IDS) produces the highest average grade?",
+"How might smoothing influence these differences?"
+]
+},
+{
+"id": "e036fbb0ec",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "produces the highest tonnage above cutoff?",
+"line": "produces the highest tonnage above cutoff?",
+"ctx": [
+"How might smoothing influence these differences?",
+"Which method (block centroid vs proportional cell evaluation) would generally be",
+"more sensitive to boundary effects?",
+"Which reserve calculation method (block centroid vs proportional cell evaluation)"
+]
+},
+{
+"id": "72b5f78d15",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 6,
+"sec": "Reviewing Results",
+"q": "Does a more detailed calculation necessarily produce a better estimate?",
+"line": "Does a more detailed calculation necessarily produce a better estimate?",
+"ctx": [
+"Which method (block centroid vs proportional cell evaluation) would generally be",
+"more sensitive to boundary effects?",
+"Which reserve calculation method (block centroid vs proportional cell evaluation)",
+"produces the highest tonnage above cutoff?"
+]
+},
+{
+"id": "50f780bd26",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 7,
+"sec": "Part E: Conditional Bias and Support Effects",
+"q": "Why do block models generally appear smoother than sample data?",
+"line": "Why do block models generally appear smoother than sample data?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "94217726a0",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 7,
+"sec": "Part E: Conditional Bias and Support Effects",
+"q": "Why are mineable blocks expected to exhibit less variability than individual samples?",
+"line": "Why are mineable blocks expected to exhibit less variability than individual samples?",
+"ctx": [
+"",
+"",
+"",
+"Why do block models generally appear smoother than sample data?"
+]
+},
+{
+"id": "4830cbabea",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 7,
+"sec": "Part E: Conditional Bias and Support Effects",
+"q": "How might smoothing affect ore-waste decisions?",
+"line": "How might smoothing affect ore-waste decisions?",
+"ctx": [
+"",
+"",
+"Why do block models generally appear smoother than sample data?",
+"Why are mineable blocks expected to exhibit less variability than individual samples?"
+]
+},
+{
+"id": "7b178f6cae",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 7,
+"sec": "Part E: Conditional Bias and Support Effects",
+"q": "How could changing block size influence conditional bias?",
+"line": "How could changing block size influence conditional bias?",
+"ctx": [
+"",
+"Why do block models generally appear smoother than sample data?",
+"Why are mineable blocks expected to exhibit less variability than individual samples?",
+"How might smoothing affect ore-waste decisions?"
+]
+},
+{
+"id": "34534e27d1",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "Why does tonnage decrease as cutoff increases?",
+"line": "Why does tonnage decrease as cutoff increases?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "74078289f3",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "Why does average grade increase?",
+"line": "Why does average grade increase?",
+"ctx": [
+"",
+"",
+"",
+"Why does tonnage decrease as cutoff increases?"
+]
+},
+{
+"id": "6e596dc2db",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "How does this relate to Module 9's discussion of grade distributions?",
+"line": "How does this relate to Module 9's discussion of grade distributions?",
+"ctx": [
+"",
+"",
+"Why does tonnage decrease as cutoff increases?",
+"Why does average grade increase?"
+]
+},
+{
+"id": "2540665e09",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "How could cutoff selection influence project economics?",
+"line": "How could cutoff selection influence project economics?",
+"ctx": [
+"",
+"Why does tonnage decrease as cutoff increases?",
+"Why does average grade increase?",
+"How does this relate to Module 9's discussion of grade distributions?"
+]
+},
+{
+"id": "6249995ce2",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Part G: Resource Classification",
+"q": "Which domain appears to have greater confidence?",
+"line": "Which domain appears to have greater confidence?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "76a93e1f2e",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Part G: Resource Classification",
+"q": "Which domain appears more uncertain?",
+"line": "Which domain appears more uncertain?",
+"ctx": [
+"",
+"",
+"",
+"Which domain appears to have greater confidence?"
+]
+},
+{
+"id": "25e3a2f08a",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Part G: Resource Classification",
+"q": "What evidence would support a Measured classification?",
+"line": "What evidence would support a Measured classification?",
+"ctx": [
+"",
+"",
+"Which domain appears to have greater confidence?",
+"Which domain appears more uncertain?"
+]
+},
+{
+"id": "43274d5108",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Part G: Resource Classification",
+"q": "What evidence might limit a domain to Inferred classification?",
+"line": "What evidence might limit a domain to Inferred classification?",
+"ctx": [
+"",
+"Which domain appears to have greater confidence?",
+"Which domain appears more uncertain?",
+"What evidence would support a Measured classification?"
+]
+},
+{
+"id": "b7b7e96624",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "Would classification depend solely on grade?",
+"line": "Would classification depend solely on grade?",
+"ctx": [
+"Which domain appears to have greater confidence?",
+"Which domain appears more uncertain?",
+"What evidence would support a Measured classification?",
+"What evidence might limit a domain to Inferred classification?"
+]
+},
+{
+"id": "8f79ec06b1",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "Why or why not?",
+"line": "Why or why not?",
+"ctx": [
+"Which domain appears more uncertain?",
+"What evidence would support a Measured classification?",
+"What evidence might limit a domain to Inferred classification?",
+"Would classification depend solely on grade?"
+]
+},
+{
+"id": "26befff010",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 10,
+"sec": "Part H: Reporting and Professional Responsibility",
+"q": "data quality, geological interpretation, compositing, variography, estimation methods, classification criteria?",
+"line": "classification criteria?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "f81efc2934",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 10,
+"sec": "Qualified Person Reflection",
+"q": "Why is documentation important?",
+"line": "Why is documentation important?",
+"ctx": [
+"defensible and appropriately disclosed.",
+"",
+"",
+""
+]
+},
+{
+"id": "8a12b7ebfc",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 10,
+"sec": "Qualified Person Reflection",
+"q": "Why is communicating uncertainty important?",
+"line": "Why is communicating uncertainty important?",
+"ctx": [
+"",
+"",
+"",
+"Why is documentation important?"
+]
+},
+{
+"id": "414f3c01c9",
+"doc": "pdf_lab11",
+"title": "Lab 11 instructions: Classification and Reporting",
+"page": 10,
+"sec": "Qualified Person Reflection",
+"q": "Is it possible to eliminate uncertainty from a resource estimate?",
+"line": "Is it possible to eliminate uncertainty from a resource estimate?",
+"ctx": [
+"",
+"",
+"Why is documentation important?",
+"Why is communicating uncertainty important?"
+]
+},
+{
+"id": "2c7dd74099",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 5,
+"sec": "Suggested Raven Ridge Lithology Colors",
+"q": "Which lithology appears likely to host mineralization?",
+"line": "1. Which lithology appears likely to host mineralization?",
+"ctx": [
+"Save the legend.",
+"Save the legend using File → Save in the Legend Editor window.",
+"Reflection",
+"Before continuing, based on your review of the data in Lab 1, consider:"
+]
+},
+{
+"id": "dcbd929dab",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 5,
+"sec": "Suggested Raven Ridge Lithology Colors",
+"q": "Which lithology appears most continuous?",
+"line": "2. Which lithology appears most continuous?",
+"ctx": [
+"Save the legend using File → Save in the Legend Editor window.",
+"Reflection",
+"Before continuing, based on your review of the data in Lab 1, consider:",
+"1. Which lithology appears likely to host mineralization?"
+]
+},
+{
+"id": "8fa824f8e7",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 5,
+"sec": "Suggested Raven Ridge Lithology Colors",
+"q": "Which lithology appears likely to represent waste or host rock?",
+"line": "3. Which lithology appears likely to represent waste or host rock?",
+"ctx": [
+"Reflection",
+"Before continuing, based on your review of the data in Lab 1, consider:",
+"1. Which lithology appears likely to host mineralization?",
+"2. Which lithology appears most continuous?"
+]
+},
+{
+"id": "7dffdc077d",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Spatial Interpretation Exercise",
+"q": "Which lithology appears most continuous throughout the project?",
+"line": "Which lithology appears most continuous throughout the project?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "81808c51ff",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Spatial Interpretation Exercise",
+"q": "Which lithology hosts most mineralization?",
+"line": "Which lithology hosts most mineralization?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Which lithology appears most continuous throughout the project?"
+]
+},
+{
+"id": "50d9019f1c",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Spatial Interpretation Exercise",
+"q": "Do lithological boundaries appear sharp or gradual?",
+"line": "Do lithological boundaries appear sharp or gradual?",
+"ctx": [
+"3.",
+"4.",
+"Which lithology appears most continuous throughout the project?",
+"Which lithology hosts most mineralization?"
+]
+},
+{
+"id": "a85644a61d",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Spatial Interpretation Exercise",
+"q": "Where do you observe the greatest uncertainty?",
+"line": "Where do you observe the greatest uncertainty?",
+"ctx": [
+"4.",
+"Which lithology appears most continuous throughout the project?",
+"Which lithology hosts most mineralization?",
+"Do lithological boundaries appear sharp or gradual?"
+]
+},
+{
+"id": "b314355eee",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Grade Interpretation Exercise",
+"q": "Are grades distributed uniformly?",
+"line": "Are grades distributed uniformly?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "7bf4c83fa2",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Grade Interpretation Exercise",
+"q": "Are higher grades clustered?",
+"line": "Are higher grades clustered?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Are grades distributed uniformly?"
+]
+},
+{
+"id": "f39b726dd0",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Grade Interpretation Exercise",
+"q": "Do some drillholes appear significantly richer than others?",
+"line": "Do some drillholes appear significantly richer than others?",
+"ctx": [
+"3.",
+"4.",
+"Are grades distributed uniformly?",
+"Are higher grades clustered?"
+]
+},
+{
+"id": "4dde0e958d",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 8,
+"sec": "Grade Interpretation Exercise",
+"q": "What does this suggest about continuity?",
+"line": "What does this suggest about continuity?",
+"ctx": [
+"4.",
+"Are grades distributed uniformly?",
+"Are higher grades clustered?",
+"Do some drillholes appear significantly richer than others?"
+]
+},
+{
+"id": "49157abb93",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part G: Drillhole Geometry",
+"q": "What is the predominant drilling orientation?",
+"line": "What is the predominant drilling orientation?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"5."
+]
+},
+{
+"id": "8811f47772",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part G: Drillhole Geometry",
+"q": "Why do you think the holes were oriented this way?",
+"line": "Why do you think the holes were oriented this way?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"What is the predominant drilling orientation?"
+]
+},
+{
+"id": "253489a454",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part G: Drillhole Geometry",
+"q": "Are the drillholes likely intersecting the mineralized zone at a high angle?",
+"line": "Are the drillholes likely intersecting the mineralized zone at a high angle?",
+"ctx": [
+"4.",
+"5.",
+"What is the predominant drilling orientation?",
+"Why do you think the holes were oriented this way?"
+]
+},
+{
+"id": "fd851f9b99",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part G: Drillhole Geometry",
+"q": "How might a different drilling direction affect the interpretation?",
+"line": "How might a different drilling direction affect the interpretation?",
+"ctx": [
+"5.",
+"What is the predominant drilling orientation?",
+"Why do you think the holes were oriented this way?",
+"Are the drillholes likely intersecting the mineralized zone at a high angle?"
+]
+},
+{
+"id": "97e98e5622",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part G: Drillhole Geometry",
+"q": "Which direction appears to have the highest data density: down-hole, along drill lines, or between drill lines?",
+"line": "lines, or between drill lines?",
+"ctx": [
+"What is the predominant drilling orientation?",
+"Why do you think the holes were oriented this way?",
+"Are the drillholes likely intersecting the mineralized zone at a high angle?",
+"How might a different drilling direction affect the interpretation?"
+]
+},
+{
+"id": "be4d8d1250",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 9,
+"sec": "Part H: Changing Your Perspective",
+"q": "How does your interpretation of the deposit change when viewed from different directions?",
+"line": "directions?",
+"ctx": [
+"your view.",
+"Spend time examining the deposit from multiple perspectives.",
+"Consider:",
+"Reflection"
+]
+},
+{
+"id": "a565aa6302",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "What is the approximate drilled thickness of the mineralized zone?",
+"line": "What is the approximate drilled thickness of the mineralized zone?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"6."
+]
+},
+{
+"id": "6fc70b6045",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "Does the mineralization appear continuous?",
+"line": "Does the mineralization appear continuous?",
+"ctx": [
+"4.",
+"5.",
+"6.",
+"What is the approximate drilled thickness of the mineralized zone?"
+]
+},
+{
+"id": "4efd1a1b30",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "Are there locations where continuity is poorly constrained?",
+"line": "Are there locations where continuity is poorly constrained?",
+"ctx": [
+"5.",
+"6.",
+"What is the approximate drilled thickness of the mineralized zone?",
+"Does the mineralization appear continuous?"
+]
+},
+{
+"id": "f1d24cd35f",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "Where must you rely most heavily on projection?",
+"line": "Where must you rely most heavily on projection?",
+"ctx": [
+"6.",
+"What is the approximate drilled thickness of the mineralized zone?",
+"Does the mineralization appear continuous?",
+"Are there locations where continuity is poorly constrained?"
+]
+},
+{
+"id": "99b33f8f98",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "Does the visualization prove continuity exists?",
+"line": "Does the visualization prove continuity exists?",
+"ctx": [
+"What is the approximate drilled thickness of the mineralized zone?",
+"Does the mineralization appear continuous?",
+"Are there locations where continuity is poorly constrained?",
+"Where must you rely most heavily on projection?"
+]
+},
+{
+"id": "ee33d215e3",
+"doc": "pdf_lab2",
+"title": "Lab 2 instructions: Interpreting Raven Ridge",
+"page": 11,
+"sec": "Part J: Section Interpretation",
+"q": "What additional data would increase your confidence in continuity?",
+"line": "What additional data would increase your confidence in continuity?",
+"ctx": [
+"Does the mineralization appear continuous?",
+"Are there locations where continuity is poorly constrained?",
+"Where must you rely most heavily on projection?",
+"Does the visualization prove continuity exists?"
+]
+},
+{
+"id": "2ccde1795f",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 1,
+"sec": "Overview",
+"q": "How much of a model is supported directly by data, and how much relies on interpretation?",
+"line": "interpretation?",
+"ctx": [
+"based on available information and assumptions.",
+"In this lab, you will import CAD data, construct surface and solid triangulations, validate",
+"model geometry, and calculate volumes. Along the way, you will consider an important",
+"question:"
+]
+},
+{
+"id": "7bdae1e5df",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 2,
+"sec": "Part A: Why Model Geometry?",
+"q": "Can a model ever completely represent reality?",
+"line": "Can a model ever completely represent reality?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "57406338fe",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 2,
+"sec": "Part A: Why Model Geometry?",
+"q": "What information exists between drillholes or survey points?",
+"line": "What information exists between drillholes or survey points?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Can a model ever completely represent reality?"
+]
+},
+{
+"id": "d3cf835947",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 2,
+"sec": "Part A: Why Model Geometry?",
+"q": "Could two competent geologists create different models from the same dataset?",
+"line": "Could two competent geologists create different models from the same dataset?",
+"ctx": [
+"3.",
+"4.",
+"Can a model ever completely represent reality?",
+"What information exists between drillholes or survey points?"
+]
+},
+{
+"id": "467b50bf30",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 2,
+"sec": "Part A: Why Model Geometry?",
+"q": "Does a visually appealing model necessarily represent a more accurate interpretation?",
+"line": "interpretation?",
+"ctx": [
+"4.",
+"Can a model ever completely represent reality?",
+"What information exists between drillholes or survey points?",
+"Could two competent geologists create different models from the same dataset?"
+]
+},
+{
+"id": "f0c59d8ec4",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 4,
+"sec": "Importing ASCII Data",
+"q": "What area appears to be covered by the survey points?",
+"line": "What area appears to be covered by the survey points?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "de123cf147",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 4,
+"sec": "Importing ASCII Data",
+"q": "Are the points evenly distributed?",
+"line": "Are the points evenly distributed?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"What area appears to be covered by the survey points?"
+]
+},
+{
+"id": "5a3c5d7479",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 4,
+"sec": "Importing ASCII Data",
+"q": "Where do you anticipate the model will be most reliable?",
+"line": "Where do you anticipate the model will be most reliable?",
+"ctx": [
+"3.",
+"4.",
+"What area appears to be covered by the survey points?",
+"Are the points evenly distributed?"
+]
+},
+{
+"id": "72f9f5a017",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 4,
+"sec": "Importing ASCII Data",
+"q": "Where might uncertainty be highest?",
+"line": "Where might uncertainty be highest?",
+"ctx": [
+"4.",
+"What area appears to be covered by the survey points?",
+"Are the points evenly distributed?",
+"Where do you anticipate the model will be most reliable?"
+]
+},
+{
+"id": "40d8047fed",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 5,
+"sec": "Part E: Importing Contour Data",
+"q": "Which dataset contains direct observations?",
+"line": "1. Which dataset contains direct observations?",
+"ctx": [
+"1 RR_TOPO",
+"Save the Design Database.",
+"Reflection",
+"The survey points and contours both describe topography."
+]
+},
+{
+"id": "823f3e1508",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 5,
+"sec": "Part E: Importing Contour Data",
+"q": "Which dataset contains interpreted information?",
+"line": "2. Which dataset contains interpreted information?",
+"ctx": [
+"Save the Design Database.",
+"Reflection",
+"The survey points and contours both describe topography.",
+"1. Which dataset contains direct observations?"
+]
+},
+{
+"id": "06c24d3c57",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 5,
+"sec": "Part E: Importing Contour Data",
+"q": "Why might combining the two improve the model?",
+"line": "3. Why might combining the two improve the model?",
+"ctx": [
+"Reflection",
+"The survey points and contours both describe topography.",
+"1. Which dataset contains direct observations?",
+"2. Which dataset contains interpreted information?"
+]
+},
+{
+"id": "e91782d315",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Part G: Creating a Surface Triangulation",
+"q": "Which areas appear well constrained?",
+"line": "Which areas appear well constrained?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "fc3b57beb8",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Part G: Creating a Surface Triangulation",
+"q": "Which areas appear poorly constrained?",
+"line": "Which areas appear poorly constrained?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Which areas appear well constrained?"
+]
+},
+{
+"id": "fd676c1ed5",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Part G: Creating a Surface Triangulation",
+"q": "Where does the model rely most heavily on interpolation?",
+"line": "Where does the model rely most heavily on interpolation?",
+"ctx": [
+"3.",
+"4.",
+"Which areas appear well constrained?",
+"Which areas appear poorly constrained?"
+]
+},
+{
+"id": "d54c45d226",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Part G: Creating a Surface Triangulation",
+"q": "How might additional survey points alter the triangulation?",
+"line": "How might additional survey points alter the triangulation?",
+"ctx": [
+"4.",
+"Which areas appear well constrained?",
+"Which areas appear poorly constrained?",
+"Where does the model rely most heavily on interpolation?"
+]
+},
+{
+"id": "80649e1ec2",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Professional Reflection",
+"q": "How could errors in the topographic model affect later engineering decisions?",
+"line": "1. How could errors in the topographic model affect later engineering decisions?",
+"ctx": [
+"Where does the model rely most heavily on interpolation?",
+"How might additional survey points alter the triangulation?",
+"Engineering studies frequently use similar surfaces for infrastructure siting, drainage",
+"analysis, pit design, and waste storage evaluation."
+]
+},
+{
+"id": "c594a327e7",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 6,
+"sec": "Part H: Viewing and Exploring Triangulations",
+"q": "Can different visualization styles make the same model appear more or less convincing?",
+"line": "convincing?",
+"ctx": [
+"Transparency controls",
+"Object properties",
+"Observe how visualization choices affect your perception of the model.",
+"Reflection"
+]
+},
+{
+"id": "bb250199ef",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 7,
+"sec": "Part I: Creating a Solid Triangulation",
+"q": "What is the overall geometry of the orebody?",
+"line": "What is the overall geometry of the orebody?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"5."
+]
+},
+{
+"id": "d87d3bb214",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 7,
+"sec": "Part I: Creating a Solid Triangulation",
+"q": "Does the orebody appear continuous?",
+"line": "Does the orebody appear continuous?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"What is the overall geometry of the orebody?"
+]
+},
+{
+"id": "df42a9e859",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 7,
+"sec": "Part I: Creating a Solid Triangulation",
+"q": "How could you determine whether the model is actually closed?",
+"line": "How could you determine whether the model is actually closed?",
+"ctx": [
+"4.",
+"5.",
+"What is the overall geometry of the orebody?",
+"Does the orebody appear continuous?"
+]
+},
+{
+"id": "72272c1c02",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 7,
+"sec": "Part I: Creating a Solid Triangulation",
+"q": "What assumptions are required to connect the interpretation between sections?",
+"line": "What assumptions are required to connect the interpretation between sections?",
+"ctx": [
+"5.",
+"What is the overall geometry of the orebody?",
+"Does the orebody appear continuous?",
+"How could you determine whether the model is actually closed?"
+]
+},
+{
+"id": "bd175089d0",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 7,
+"sec": "Part I: Creating a Solid Triangulation",
+"q": "Does the triangulation prove that continuity exists?",
+"line": "6. Does the triangulation prove that continuity exists?",
+"ctx": [
+"Does the orebody appear continuous?",
+"How could you determine whether the model is actually closed?",
+"What assumptions are required to connect the interpretation between sections?",
+"The completed triangulation presents a continuous orebody."
+]
+},
+{
+"id": "15d0802d0b",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Stability Checks",
+"q": "Did the triangulation pass the validity checks?",
+"line": "Did the triangulation pass the validity checks?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "0d4fdf77aa",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Stability Checks",
+"q": "Did it pass the stability checks?",
+"line": "Did it pass the stability checks?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Did the triangulation pass the validity checks?"
+]
+},
+{
+"id": "738175c59a",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Stability Checks",
+"q": "Why is validation important before volume calculations?",
+"line": "Why is validation important before volume calculations?",
+"ctx": [
+"3.",
+"4.",
+"Did the triangulation pass the validity checks?",
+"Did it pass the stability checks?"
+]
+},
+{
+"id": "0ecb7a0bdc",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Stability Checks",
+"q": "What might happen if a flawed model were used in an engineering study?",
+"line": "What might happen if a flawed model were used in an engineering study?",
+"ctx": [
+"4.",
+"Did the triangulation pass the validity checks?",
+"Did it pass the stability checks?",
+"Why is validation important before volume calculations?"
+]
+},
+{
+"id": "88583e6842",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Part K: Volume and Tonnage Calculations",
+"q": "Is the reported volume exact?",
+"line": "1. Is the reported volume exact?",
+"ctx": [
+"Tonnage",
+"Reflection",
+"Volume and tonnage calculations produce numerical results.",
+"However, numbers can create a false sense of certainty."
+]
+},
+{
+"id": "bfdd758f1f",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 8,
+"sec": "Part K: Volume and Tonnage Calculations",
+"q": "Is the reported tonnage exact?",
+"line": "2. Is the reported tonnage exact?",
+"ctx": [
+"Reflection",
+"Volume and tonnage calculations produce numerical results.",
+"However, numbers can create a false sense of certainty.",
+"1. Is the reported volume exact?"
+]
+},
+{
+"id": "099a2b42ce",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 9,
+"sec": "Part K: Volume and Tonnage Calculations",
+"q": "What assumptions influence these estimates?",
+"line": "What assumptions influence these estimates?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"6."
+]
+},
+{
+"id": "5ea79f4a69",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 9,
+"sec": "Part K: Volume and Tonnage Calculations",
+"q": "What information would improve confidence in the model?",
+"line": "What information would improve confidence in the model?",
+"ctx": [
+"4.",
+"5.",
+"6.",
+"What assumptions influence these estimates?"
+]
+},
+{
+"id": "6ec0b14eca",
+"doc": "pdf_lab3",
+"title": "Lab 3 instructions: Can You Trust the Model?",
+"page": 9,
+"sec": "Part K: Volume and Tonnage Calculations",
+"q": "How could an incorrect density assumption affect tonnage estimates and project economics?",
+"line": "economics?",
+"ctx": [
+"What information would improve confidence in the model?",
+"Identify one source of uncertainty affecting the estimate.",
+"Identify one potential source of optimism bias that could influence interpretation of",
+"the model."
+]
+},
+{
+"id": "32cc51bea1",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 1,
+"sec": "Overview",
+"q": "Can the data be trusted?",
+"line": "Can the data be trusted?",
+"ctx": [
+"In Module 04, you examined the Bre-X fraud and explored how weak verification systems,",
+"inadequate scrutiny, and poor professional judgment can allow incorrect conclusions to",
+"persist. While fraud is rare, data errors are common. Both create the same fundamental",
+"challenge:"
+]
+},
+{
+"id": "47b6c4c8db",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 2,
+"sec": "Part B: Your Role at Raven Ridge",
+"q": "Before we continue modeling and evaluating Raven Ridge, are we confident the database is correct?",
+"line": "is correct?",
+"ctx": [
+"Validation improves confidence in the database, but it does not guarantee correctness.",
+"Professional judgment remains essential.",
+"Following completion of the preliminary geological models developed in Lab 3, the senior",
+"engineer reviewing the project asks an important question:"
+]
+},
+{
+"id": "bbe61aae44",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 8,
+"sec": "Reflection",
+"q": "Does an unusual survey measurement automatically represent an error?",
+"line": "1. Does an unusual survey measurement automatically represent an error?",
+"ctx": [
+"",
+"Grade (Assay)"
+]
+},
+{
+"id": "990e0f8c64",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 12,
+"sec": "Reflection",
+"q": "What types of errors can database validation detect effectively?",
+"line": "What types of errors can database validation detect effectively?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"5."
+]
+},
+{
+"id": "7cccd15901",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 12,
+"sec": "Reflection",
+"q": "What types of errors could remain undetected after validation?",
+"line": "What types of errors could remain undetected after validation?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"What types of errors can database validation detect effectively?"
+]
+},
+{
+"id": "d8f1c9873e",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 12,
+"sec": "Reflection",
+"q": "Could a deliberately falsified dataset pass database validation? Why or why not?",
+"line": "Could a deliberately falsified dataset pass database validation? Why or why not?",
+"ctx": [
+"4.",
+"5.",
+"What types of errors can database validation detect effectively?",
+"What types of errors could remain undetected after validation?"
+]
+},
+{
+"id": "5dc64f8cdb",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 12,
+"sec": "Reflection",
+"q": "Which lesson from Bre-X is most relevant to database validation?",
+"line": "Which lesson from Bre-X is most relevant to database validation?",
+"ctx": [
+"5.",
+"What types of errors can database validation detect effectively?",
+"What types of errors could remain undetected after validation?",
+"Could a deliberately falsified dataset pass database validation? Why or why not?"
+]
+},
+{
+"id": "76ca5efa9d",
+"doc": "pdf_lab4",
+"title": "Lab 4 instructions: Validation and Verification",
+"page": 12,
+"sec": "Reflection",
+"q": "If you were signing a public technical report, would a successful database validation be enough to satisfy your professional responsibility? Why or why not?",
+"line": "be enough to satisfy your professional responsibility? Why or why not?",
+"ctx": [
+"Could a deliberately falsified dataset pass database validation? Why or why not?",
+"Which lesson from Bre-X is most relevant to database validation?",
+"How do validation, verification, and professional skepticism work together to reduce",
+"risk?"
+]
+},
+{
+"id": "8abf302921",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 1,
+"sec": "Overview",
+"q": "How should the mineralization be divided into geological domains?",
+"line": "How should the mineralization be divided into geological domains?",
+"ctx": [
+"data and began interpreting spatial relationships. In Lab 3, you converted those",
+"interpretations into geometric models. In Lab 4, you evaluated whether the underlying data",
+"were trustworthy.",
+"You now face a new challenge:"
+]
+},
+{
+"id": "f33cac4724",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 2,
+"sec": "Why Domains Matter Later",
+"q": "What makes two samples geologically similar?",
+"line": "What makes two samples geologically similar?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "f1b24bf465",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 2,
+"sec": "Why Domains Matter Later",
+"q": "Should geology and grade always be modeled together?",
+"line": "Should geology and grade always be modeled together?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"What makes two samples geologically similar?"
+]
+},
+{
+"id": "516650f4b8",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 2,
+"sec": "Why Domains Matter Later",
+"q": "Can two professionals create different domain interpretations from the same data?",
+"line": "Can two professionals create different domain interpretations from the same data?",
+"ctx": [
+"3.",
+"4.",
+"What makes two samples geologically similar?",
+"Should geology and grade always be modeled together?"
+]
+},
+{
+"id": "c6b70d5351",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 2,
+"sec": "Why Domains Matter Later",
+"q": "Does a domain represent observed data or interpretation?",
+"line": "Does a domain represent observed data or interpretation?",
+"ctx": [
+"4.",
+"What makes two samples geologically similar?",
+"Should geology and grade always be modeled together?",
+"Can two professionals create different domain interpretations from the same data?"
+]
+},
+{
+"id": "a0087c9b53",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 3,
+"sec": "Important Concept",
+"q": "Which interpretation is most defensible given the available data?",
+"line": "Which interpretation is most defensible given the available data?",
+"ctx": [
+"Modeling constraints",
+"The computer generates the resulting geometry.",
+"Neither approach is automatically correct.",
+"The important question is:"
+]
+},
+{
+"id": "a54589159c",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 5,
+"sec": "Part D: Load Geological Data",
+"q": "What information will be used to create the geological models?",
+"line": "1. What information will be used to create the geological models?",
+"ctx": [
+"The Raven Ridge ISIS drillhole database",
+"Associated legends",
+"Follow the GeologyCore workflow instructions to complete the import process.",
+"Reflection"
+]
+},
+{
+"id": "076723aee3",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 5,
+"sec": "Part D: Load Geological Data",
+"q": "What information is not available?",
+"line": "2. What information is not available?",
+"ctx": [
+"Associated legends",
+"Follow the GeologyCore workflow instructions to complete the import process.",
+"Reflection",
+"1. What information will be used to create the geological models?"
+]
+},
+{
+"id": "b96dc66036",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 5,
+"sec": "Part D: Load Geological Data",
+"q": "How might missing information affect future interpretations?",
+"line": "3. How might missing information affect future interpretations?",
+"ctx": [
+"Follow the GeologyCore workflow instructions to complete the import process.",
+"Reflection",
+"1. What information will be used to create the geological models?",
+"2. What information is not available?"
+]
+},
+{
+"id": "68fa561ae5",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part E: Reviewing and Exploring the Data",
+"q": "Do all lithologies appear to contain similar grades?",
+"line": "Do all lithologies appear to contain similar grades?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "570779543a",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part E: Reviewing and Exploring the Data",
+"q": "Are some lithologies associated with higher grades?",
+"line": "Are some lithologies associated with higher grades?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Do all lithologies appear to contain similar grades?"
+]
+},
+{
+"id": "45c985f4fa",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part E: Reviewing and Exploring the Data",
+"q": "Does the data suggest distinct populations?",
+"line": "Does the data suggest distinct populations?",
+"ctx": [
+"3.",
+"4.",
+"Do all lithologies appear to contain similar grades?",
+"Are some lithologies associated with higher grades?"
+]
+},
+{
+"id": "fad1b7c033",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part E: Reviewing and Exploring the Data",
+"q": "Would separate domains be justified?",
+"line": "Would separate domains be justified?",
+"ctx": [
+"4.",
+"Do all lithologies appear to contain similar grades?",
+"Are some lithologies associated with higher grades?",
+"Does the data suggest distinct populations?"
+]
+},
+{
+"id": "21032117d3",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "How do the grade distributions differ between the rd and alt_smk domains?",
+"line": "1. How do the grade distributions differ between the rd and alt_smk domains?",
+"ctx": [
+"1 alt_smk",
+"Review the resulting statistics for each domain.",
+"Reflection",
+"Review the statistical charts and summaries generated for the domains."
+]
+},
+{
+"id": "674b0fcd18",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "Do the statistics suggest that these lithologies behave as a single population or as separate populations?",
+"line": "separate populations?",
+"ctx": [
+"Review the resulting statistics for each domain.",
+"Reflection",
+"Review the statistical charts and summaries generated for the domains.",
+"1. How do the grade distributions differ between the rd and alt_smk domains?"
+]
+},
+{
+"id": "196091a9d4",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "Which domain appears to contain the highest-grade mineralization?",
+"line": "3. Which domain appears to contain the highest-grade mineralization?",
+"ctx": [
+"Review the statistical charts and summaries generated for the domains.",
+"1. How do the grade distributions differ between the rd and alt_smk domains?",
+"2. Do the statistics suggest that these lithologies behave as a single population or as",
+"separate populations?"
+]
+},
+{
+"id": "3177c65ce9",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "Which domain appears more internally consistent?",
+"line": "4. Which domain appears more internally consistent?",
+"ctx": [
+"1. How do the grade distributions differ between the rd and alt_smk domains?",
+"2. Do the statistics suggest that these lithologies behave as a single population or as",
+"separate populations?",
+"3. Which domain appears to contain the highest-grade mineralization?"
+]
+},
+{
+"id": "498c06a42c",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "How do the statistical differences support (or contradict) your geological interpretation?",
+"line": "interpretation?",
+"ctx": [
+"2. Do the statistics suggest that these lithologies behave as a single population or as",
+"separate populations?",
+"3. Which domain appears to contain the highest-grade mineralization?",
+"4. Which domain appears more internally consistent?"
+]
+},
+{
+"id": "c16152c196",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Part F: Defining Mineralized Domains",
+"q": "If these domains were combined during estimation, what information might be lost?",
+"line": "6. If these domains were combined during estimation, what information might be lost?",
+"ctx": [
+"3. Which domain appears to contain the highest-grade mineralization?",
+"4. Which domain appears more internally consistent?",
+"5. How do the statistical differences support (or contradict) your geological",
+"interpretation?"
+]
+},
+{
+"id": "479c577d90",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Professional Reflection",
+"q": "Would you be comfortable defending your domain definition as a Qualified Person?",
+"line": "1. Would you be comfortable defending your domain definition as a Qualified Person?",
+"ctx": [
+"5. How do the statistical differences support (or contradict) your geological",
+"interpretation?",
+"6. If these domains were combined during estimation, what information might be lost?",
+"Module 05 emphasized that assumptions and methods influence reported results."
+]
+},
+{
+"id": "f7e484110c",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Professional Reflection",
+"q": "What evidence supports your interpretation?",
+"line": "2. What evidence supports your interpretation?",
+"ctx": [
+"interpretation?",
+"6. If these domains were combined during estimation, what information might be lost?",
+"Module 05 emphasized that assumptions and methods influence reported results.",
+"1. Would you be comfortable defending your domain definition as a Qualified Person?"
+]
+},
+{
+"id": "ab5bbdcf16",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 6,
+"sec": "Professional Reflection",
+"q": "What uncertainty still exists regarding the location or continuity of the domain boundaries?",
+"line": "boundaries?",
+"ctx": [
+"6. If these domains were combined during estimation, what information might be lost?",
+"Module 05 emphasized that assumptions and methods influence reported results.",
+"1. Would you be comfortable defending your domain definition as a Qualified Person?",
+"2. What evidence supports your interpretation?"
+]
+},
+{
+"id": "9ff5eafa57",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 7,
+"sec": "Part H: Comparing Modeling Approaches",
+"q": "Which modeling method produced the most realistic geometry?",
+"line": "1. Which modeling method produced the most realistic geometry?",
+"ctx": [
+"Continuity",
+"Complexity",
+"Geological realism",
+"Reflection"
+]
+},
+{
+"id": "ad14a59ea1",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 8,
+"sec": "Part H: Comparing Modeling Approaches",
+"q": "Which method appears most sensitive to sparse data?",
+"line": "2. Which method appears most sensitive to sparse data?",
+"ctx": []
+},
+{
+"id": "f05125933e",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 8,
+"sec": "Part H: Comparing Modeling Approaches",
+"q": "Do all models honor the drillhole information equally well, and how would you evaluate that?",
+"line": "evaluate that?",
+"ctx": [
+"2. Which method appears most sensitive to sparse data?"
+]
+},
+{
+"id": "34621fd119",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 8,
+"sec": "Part H: Comparing Modeling Approaches",
+"q": "Which model would you be most comfortable defending in a technical report?",
+"line": "4. Which model would you be most comfortable defending in a technical report?",
+"ctx": [
+"2. Which method appears most sensitive to sparse data?",
+"3. Do all models honor the drillhole information equally well, and how would you",
+"evaluate that?"
+]
+},
+{
+"id": "8348e58545",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "What assumptions are built into your preferred model?",
+"line": "What assumptions are built into your preferred model?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"5."
+]
+},
+{
+"id": "85d93e5e40",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "What uncertainty remains unresolved?",
+"line": "What uncertainty remains unresolved?",
+"ctx": [
+"3.",
+"4.",
+"5.",
+"What assumptions are built into your preferred model?"
+]
+},
+{
+"id": "211b536265",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "How could different professionals create different models from the same data?",
+"line": "How could different professionals create different models from the same data?",
+"ctx": [
+"4.",
+"5.",
+"What assumptions are built into your preferred model?",
+"What uncertainty remains unresolved?"
+]
+},
+{
+"id": "bd9224cedb",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "Would alternative domain boundaries produce different future estimates?",
+"line": "Would alternative domain boundaries produce different future estimates?",
+"ctx": [
+"5.",
+"What assumptions are built into your preferred model?",
+"What uncertainty remains unresolved?",
+"How could different professionals create different models from the same data?"
+]
+},
+{
+"id": "a53856f709",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "What information would you disclose to investors about modeling uncertainty?",
+"line": "What information would you disclose to investors about modeling uncertainty?",
+"ctx": [
+"What assumptions are built into your preferred model?",
+"What uncertainty remains unresolved?",
+"How could different professionals create different models from the same data?",
+"Would alternative domain boundaries produce different future estimates?"
+]
+},
+{
+"id": "3c06fb6a78",
+"doc": "pdf_lab5",
+"title": "Lab 5 instructions: Defending a Geological Model",
+"page": 9,
+"sec": "Part J: Modeling, Disclosure, and Professional Responsibility",
+"q": "If two equally qualified professionals developed different domain models from the same data, should both models be disclosed? Why or why not?",
+"line": "data, should both models be disclosed? Why or why not?",
+"ctx": [
+"What uncertainty remains unresolved?",
+"How could different professionals create different models from the same data?",
+"Would alternative domain boundaries produce different future estimates?",
+"What information would you disclose to investors about modeling uncertainty?"
+]
+},
+{
+"id": "1a9a4b8ac2",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 1,
+"sec": "Overview",
+"q": "How do raw drillhole samples become data suitable for resource estimation?",
+"line": "How do raw drillhole samples become data suitable for resource estimation?",
+"ctx": [
+"drillhole data and began interpreting geological patterns. In Lab 3, you developed geological",
+"models. In Lab 4, you validated the underlying data. In Lab 5, you defined geological",
+"domains and explored alternative interpretations of the deposit.",
+"You now face a new challenge:"
+]
+},
+{
+"id": "75fc610123",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 2,
+"sec": "Part A: Why Composite Data?",
+"q": "Why might irregular sample lengths create problems during estimation?",
+"line": "Why might irregular sample lengths create problems during estimation?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "fd4bc3eaf4",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 2,
+"sec": "Part A: Why Composite Data?",
+"q": "Should a 0.5 m sample influence an estimate as much as a 10 m sample?",
+"line": "Should a 0.5 m sample influence an estimate as much as a 10 m sample?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Why might irregular sample lengths create problems during estimation?"
+]
+},
+{
+"id": "c36b1fca61",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 2,
+"sec": "Part A: Why Composite Data?",
+"q": "Does averaging data reduce uncertainty or simply change its representation?",
+"line": "Does averaging data reduce uncertainty or simply change its representation?",
+"ctx": [
+"3.",
+"4.",
+"Why might irregular sample lengths create problems during estimation?",
+"Should a 0.5 m sample influence an estimate as much as a 10 m sample?"
+]
+},
+{
+"id": "20620a59d0",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 2,
+"sec": "Part A: Why Composite Data?",
+"q": "Could different compositing approaches produce different resource estimates?",
+"line": "Could different compositing approaches produce different resource estimates?",
+"ctx": [
+"4.",
+"Why might irregular sample lengths create problems during estimation?",
+"Should a 0.5 m sample influence an estimate as much as a 10 m sample?",
+"Does averaging data reduce uncertainty or simply change its representation?"
+]
+},
+{
+"id": "2d9c92fa98",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Understanding Straight Composites",
+"q": "How do the straight composites differ from the original assay intervals?",
+"line": "How do the straight composites differ from the original assay intervals?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "751fe72a7b",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Understanding Straight Composites",
+"q": "Have the grade values changed?",
+"line": "Have the grade values changed?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"How do the straight composites differ from the original assay intervals?"
+]
+},
+{
+"id": "c1970da53f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Understanding Straight Composites",
+"q": "What information has been added during compositing?",
+"line": "What information has been added during compositing?",
+"ctx": [
+"3.",
+"4.",
+"How do the straight composites differ from the original assay intervals?",
+"Have the grade values changed?"
+]
+},
+{
+"id": "a0b6680577",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Understanding Straight Composites",
+"q": "Why are spatial coordinates important for future estimation?",
+"line": "Why are spatial coordinates important for future estimation?",
+"ctx": [
+"4.",
+"How do the straight composites differ from the original assay intervals?",
+"Have the grade values changed?",
+"What information has been added during compositing?"
+]
+},
+{
+"id": "031c3aa826",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Part C: Visualizing Composite Data",
+"q": "Do the composites honor the original drillhole information?",
+"line": "1. Do the composites honor the original drillhole information?",
+"ctx": [
+"Choose GRADE and the Assay field and Finish.",
+"Load the composite database and display grades using your existing GRADE legend.",
+"Compare the composite points with the original drillhole information.",
+"Reflection"
+]
+},
+{
+"id": "3b52ba17cc",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Part C: Visualizing Composite Data",
+"q": "What advantages do composite points provide compared to raw interval data?",
+"line": "2. What advantages do composite points provide compared to raw interval data?",
+"ctx": [
+"Load the composite database and display grades using your existing GRADE legend.",
+"Compare the composite points with the original drillhole information.",
+"Reflection",
+"1. Do the composites honor the original drillhole information?"
+]
+},
+{
+"id": "3a25b5a533",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 6,
+"sec": "Part C: Visualizing Composite Data",
+"q": "What assumptions have been introduced so far?",
+"line": "3. What assumptions have been introduced so far?",
+"ctx": [
+"Compare the composite points with the original drillhole information.",
+"Reflection",
+"1. Do the composites honor the original drillhole information?",
+"2. What advantages do composite points provide compared to raw interval data?"
+]
+},
+{
+"id": "dbff4075b8",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "What is the typical composite length?",
+"line": "What is the typical composite length?",
+"ctx": [
+"5.",
+"6.",
+"7.",
+"8."
+]
+},
+{
+"id": "16f79cecce",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "Which original intervals were modified?",
+"line": "Which original intervals were modified?",
+"ctx": [
+"6.",
+"7.",
+"8.",
+"What is the typical composite length?"
+]
+},
+{
+"id": "5d8281073f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "How does the run-length method regularize the data?",
+"line": "How does the run-length method regularize the data?",
+"ctx": [
+"7.",
+"8.",
+"What is the typical composite length?",
+"Which original intervals were modified?"
+]
+},
+{
+"id": "4f87e0d8ac",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "How might a 4 m composite length influence grade variability?",
+"line": "How might a 4 m composite length influence grade variability?",
+"ctx": [
+"8.",
+"What is the typical composite length?",
+"Which original intervals were modified?",
+"How does the run-length method regularize the data?"
+]
+},
+{
+"id": "cae109f494",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "What mining assumptions are implied by selecting a 4 m support length?",
+"line": "What mining assumptions are implied by selecting a 4 m support length?",
+"ctx": [
+"What is the typical composite length?",
+"Which original intervals were modified?",
+"How does the run-length method regularize the data?",
+"How might a 4 m composite length influence grade variability?"
+]
+},
+{
+"id": "9a7ed14b92",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "Would a 1 m composite represent the deposit differently?",
+"line": "Would a 1 m composite represent the deposit differently?",
+"ctx": [
+"Which original intervals were modified?",
+"How does the run-length method regularize the data?",
+"How might a 4 m composite length influence grade variability?",
+"What mining assumptions are implied by selecting a 4 m support length?"
+]
+},
+{
+"id": "b23b6a6419",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 7,
+"sec": "Why Run-Length Composites?",
+"q": "Would a 12 m composite represent the deposit differently?",
+"line": "Would a 12 m composite represent the deposit differently?",
+"ctx": [
+"How does the run-length method regularize the data?",
+"How might a 4 m composite length influence grade variability?",
+"What mining assumptions are implied by selecting a 4 m support length?",
+"Would a 1 m composite represent the deposit differently?"
+]
+},
+{
+"id": "c71d848c68",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part E: Creating Geology Composites",
+"q": "How do geology composites differ from run-length composites?",
+"line": "How do geology composites differ from run-length composites?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "b78e6f97bd",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part E: Creating Geology Composites",
+"q": "Which method appears to preserve geological boundaries more effectively?",
+"line": "Which method appears to preserve geological boundaries more effectively?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"How do geology composites differ from run-length composites?"
+]
+},
+{
+"id": "8b7cbb8f8f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part E: Creating Geology Composites",
+"q": "Which method creates the most regular dataset?",
+"line": "Which method creates the most regular dataset?",
+"ctx": [
+"3.",
+"4.",
+"How do geology composites differ from run-length composites?",
+"Which method appears to preserve geological boundaries more effectively?"
+]
+},
+{
+"id": "c7dc9919e1",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part E: Creating Geology Composites",
+"q": "What trade-offs exist between geological realism and data regularity?",
+"line": "What trade-offs exist between geological realism and data regularity?",
+"ctx": [
+"4.",
+"How do geology composites differ from run-length composites?",
+"Which method appears to preserve geological boundaries more effectively?",
+"Which method creates the most regular dataset?"
+]
+},
+{
+"id": "10eef490d5",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Professional Reflection",
+"q": "Could both methods be technically reasonable?",
+"line": "1. Could both methods be technically reasonable?",
+"ctx": [
+"Which method appears to preserve geological boundaries more effectively?",
+"Which method creates the most regular dataset?",
+"What trade-offs exist between geological realism and data regularity?",
+"Suppose two resource modelers choose different compositing methods."
+]
+},
+{
+"id": "7bba88be4a",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Professional Reflection",
+"q": "How might the compositing strategy influence future estimates?",
+"line": "2. How might the compositing strategy influence future estimates?",
+"ctx": [
+"Which method creates the most regular dataset?",
+"What trade-offs exist between geological realism and data regularity?",
+"Suppose two resource modelers choose different compositing methods.",
+"1. Could both methods be technically reasonable?"
+]
+},
+{
+"id": "b11c88458e",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Professional Reflection",
+"q": "What evidence would you use to justify your preferred approach?",
+"line": "3. What evidence would you use to justify your preferred approach?",
+"ctx": [
+"What trade-offs exist between geological realism and data regularity?",
+"Suppose two resource modelers choose different compositing methods.",
+"1. Could both methods be technically reasonable?",
+"2. How might the compositing strategy influence future estimates?"
+]
+},
+{
+"id": "a38decc3e1",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part F: Comparing Composite Strategies",
+"q": "Which compositing method produces the most regular dataset?",
+"line": "1. Which compositing method produces the most regular dataset?",
+"ctx": [
+"Number of composites",
+"Geological representation",
+"Spatial locations",
+"Reflection"
+]
+},
+{
+"id": "47aa177313",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 8,
+"sec": "Part F: Comparing Composite Strategies",
+"q": "Which method best preserves geological boundaries?",
+"line": "2. Which method best preserves geological boundaries?",
+"ctx": [
+"Geological representation",
+"Spatial locations",
+"Reflection",
+"1. Which compositing method produces the most regular dataset?"
+]
+},
+{
+"id": "af9b90ecee",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part F: Comparing Composite Strategies",
+"q": "Which method appears to reduce grade variability the most?",
+"line": "3. Which method appears to reduce grade variability the most?",
+"ctx": []
+},
+{
+"id": "3b53e25167",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part F: Comparing Composite Strategies",
+"q": "Which method would be most appropriate for future resource estimation?",
+"line": "4. Which method would be most appropriate for future resource estimation?",
+"ctx": [
+"3. Which method appears to reduce grade variability the most?"
+]
+},
+{
+"id": "e505f4499f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "How does composite length influence the representation of the deposit?",
+"line": "How does composite length influence the representation of the deposit?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "f426647c70",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "How could different composite lengths produce different future resource estimates?",
+"line": "How could different composite lengths produce different future resource estimates?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"How does composite length influence the representation of the deposit?"
+]
+},
+{
+"id": "168088c889",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "What mining assumptions are implied when selecting a composite length?",
+"line": "What mining assumptions are implied when selecting a composite length?",
+"ctx": [
+"3.",
+"4.",
+"How does composite length influence the representation of the deposit?",
+"How could different composite lengths produce different future resource estimates?"
+]
+},
+{
+"id": "36e2b96069",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Professional Reflection",
+"q": "Does a longer composite increase certainty, or only change the way variability is represented?",
+"line": "represented?",
+"ctx": [
+"4.",
+"How does composite length influence the representation of the deposit?",
+"How could different composite lengths produce different future resource estimates?",
+"What mining assumptions are implied when selecting a composite length?"
+]
+},
+{
+"id": "57718ffd86",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part G: Connecting Domains and Composites",
+"q": "Why is it important to consider geological boundaries during compositing?",
+"line": "1. Why is it important to consider geological boundaries during compositing?",
+"ctx": [
+"In Lab 5, you established geological domains for the Raven Ridge deposit. Those domains",
+"now influence how composite intervals are generated and how future estimates will be",
+"constrained.",
+"Reflection"
+]
+},
+{
+"id": "24707fec5f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part G: Connecting Domains and Composites",
+"q": "How might compositing across domain boundaries affect future estimates?",
+"line": "2. How might compositing across domain boundaries affect future estimates?",
+"ctx": [
+"now influence how composite intervals are generated and how future estimates will be",
+"constrained.",
+"Reflection",
+"1. Why is it important to consider geological boundaries during compositing?"
+]
+},
+{
+"id": "e998610074",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part G: Connecting Domains and Composites",
+"q": "Which compositing method appears most consistent with the geological domains you developed?",
+"line": "you developed?",
+"ctx": [
+"constrained.",
+"Reflection",
+"1. Why is it important to consider geological boundaries during compositing?",
+"2. How might compositing across domain boundaries affect future estimates?"
+]
+},
+{
+"id": "baa5e4c362",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part G: Connecting Domains and Composites",
+"q": "What geological information might be lost if domain boundaries are ignored?",
+"line": "4. What geological information might be lost if domain boundaries are ignored?",
+"ctx": [
+"1. Why is it important to consider geological boundaries during compositing?",
+"2. How might compositing across domain boundaries affect future estimates?",
+"3. Which compositing method appears most consistent with the geological domains",
+"you developed?"
+]
+},
+{
+"id": "534291cd6c",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 9,
+"sec": "Part H: Professional Responsibility",
+"q": "Which composite database would you use for future resource estimation?",
+"line": "1. Which composite database would you use for future resource estimation?",
+"ctx": [
+"you developed?",
+"4. What geological information might be lost if domain boundaries are ignored?",
+"Imagine you are the Qualified Person responsible for the Raven Ridge project.",
+"Answer the following:"
+]
+},
+{
+"id": "a9704e828f",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part H: Professional Responsibility",
+"q": "What assumptions would you disclose regarding the compositing process?",
+"line": "2. What assumptions would you disclose regarding the compositing process?",
+"ctx": []
+},
+{
+"id": "9a5b1f4af1",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part H: Professional Responsibility",
+"q": "What uncertainty remains despite the compositing process?",
+"line": "3. What uncertainty remains despite the compositing process?",
+"ctx": [
+"2. What assumptions would you disclose regarding the compositing process?"
+]
+},
+{
+"id": "19d97e315b",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part H: Professional Responsibility",
+"q": "How would you justify your compositing decisions to another geologist reviewing your work?",
+"line": "your work?",
+"ctx": [
+"2. What assumptions would you disclose regarding the compositing process?",
+"3. What uncertainty remains despite the compositing process?"
+]
+},
+{
+"id": "4747c31971",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part I: Connecting Composites to Statistics and Estimation",
+"q": "Which composite method would you expect to produce the lowest variability?",
+"line": "Which composite method would you expect to produce the lowest variability?",
+"ctx": [
+"The statistical properties of a dataset do not exist independently of the modeling process.",
+"Decisions such as domain definition, composite length, and treatment of geological",
+"boundaries all influence the statistics that will later be used in resource estimation.",
+"Reflection"
+]
+},
+{
+"id": "6dc85859fb",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part I: Connecting Composites to Statistics and Estimation",
+"q": "Which method is most likely to smooth the grade distribution?",
+"line": "Which method is most likely to smooth the grade distribution?",
+"ctx": [
+"Decisions such as domain definition, composite length, and treatment of geological",
+"boundaries all influence the statistics that will later be used in resource estimation.",
+"Reflection",
+"Which composite method would you expect to produce the lowest variability?"
+]
+},
+{
+"id": "62b71dc9b6",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part I: Connecting Composites to Statistics and Estimation",
+"q": "How might compositing affect the mean grade of a domain?",
+"line": "How might compositing affect the mean grade of a domain?",
+"ctx": [
+"boundaries all influence the statistics that will later be used in resource estimation.",
+"Reflection",
+"Which composite method would you expect to produce the lowest variability?",
+"Which method is most likely to smooth the grade distribution?"
+]
+},
+{
+"id": "77eaa8e0ec",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part I: Connecting Composites to Statistics and Estimation",
+"q": "Can two composite databases derived from the same drillhole data have different statistical properties? Why?",
+"line": "statistical properties? Why?",
+"ctx": [
+"Reflection",
+"Which composite method would you expect to produce the lowest variability?",
+"Which method is most likely to smooth the grade distribution?",
+"How might compositing affect the mean grade of a domain?"
+]
+},
+{
+"id": "653da443c7",
+"doc": "pdf_lab6",
+"title": "Lab 6 instructions: Compositing",
+"page": 10,
+"sec": "Part I: Connecting Composites to Statistics and Estimation",
+"q": "What does this imply about the relationship between modeling decisions and resource estimation?",
+"line": "resource estimation?",
+"ctx": [
+"Which method is most likely to smooth the grade distribution?",
+"How might compositing affect the mean grade of a domain?",
+"Can two composite databases derived from the same drillhole data have different",
+"statistical properties? Why?"
+]
+},
+{
+"id": "5817cc61d9",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Reflection",
+"q": "Which model better represents geological contacts?",
+"line": "Which model better represents geological contacts?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "2dcc51a482",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Reflection",
+"q": "Where do you observe differences?",
+"line": "Where do you observe differences?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Which model better represents geological contacts?"
+]
+},
+{
+"id": "a53574b2a9",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Reflection",
+"q": "Which model contains more blocks?",
+"line": "Which model contains more blocks?",
+"ctx": [
+"3.",
+"4.",
+"Which model better represents geological contacts?",
+"Where do you observe differences?"
+]
+},
+{
+"id": "efd5122ddb",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Reflection",
+"q": "Does the sub-blocked model contain more information or simply a different representation of the same information?",
+"line": "representation of the same information?",
+"ctx": [
+"4.",
+"Which model better represents geological contacts?",
+"Where do you observe differences?",
+"Which model contains more blocks?"
+]
+},
+{
+"id": "b9364b9254",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Connection to Module 07",
+"q": "Where do values change rapidly?",
+"line": "Where do values change rapidly?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "a79416071f",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Connection to Module 07",
+"q": "Where do values remain consistent?",
+"line": "Where do values remain consistent?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"Where do values change rapidly?"
+]
+},
+{
+"id": "8c229d4512",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Connection to Module 07",
+"q": "How are geological contacts represented?",
+"line": "How are geological contacts represented?",
+"ctx": [
+"3.",
+"4.",
+"Where do values change rapidly?",
+"Where do values remain consistent?"
+]
+},
+{
+"id": "6b780e9994",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 12,
+"sec": "Connection to Module 07",
+"q": "How does sub-blocking affect these contacts?",
+"line": "How does sub-blocking affect these contacts?",
+"ctx": [
+"4.",
+"Where do values change rapidly?",
+"Where do values remain consistent?",
+"How are geological contacts represented?"
+]
+},
+{
+"id": "cf226bd1e3",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Connection to Module 08",
+"q": "How much data support this estimate?",
+"line": "How much data support this estimate?",
+"ctx": [
+"1.",
+"2.",
+"3.",
+"4."
+]
+},
+{
+"id": "3cda13bbfd",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Connection to Module 08",
+"q": "How far away are nearby samples?",
+"line": "How far away are nearby samples?",
+"ctx": [
+"2.",
+"3.",
+"4.",
+"How much data support this estimate?"
+]
+},
+{
+"id": "4b08e6107b",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Connection to Module 08",
+"q": "How well constrained are the boundaries?",
+"line": "How well constrained are the boundaries?",
+"ctx": [
+"3.",
+"4.",
+"How much data support this estimate?",
+"How far away are nearby samples?"
+]
+},
+{
+"id": "6085167234",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Connection to Module 08",
+"q": "What assumptions influenced the model?",
+"line": "What assumptions influenced the model?",
+"ctx": [
+"4.",
+"How much data support this estimate?",
+"How far away are nearby samples?",
+"How well constrained are the boundaries?"
+]
+},
+{
+"id": "0a8c73a60d",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "Why are boundaries required in block modeling?",
+"line": "2. Why are boundaries required in block modeling?",
+"ctx": [
+"These questions help engineers evaluate model confidence and uncertainty.",
+"Before completing the lab quiz, reflect on the following:",
+"1. What is the fundamental difference between a regular and sub-blocked block",
+"model?"
+]
+},
+{
+"id": "91dad58edc",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "Why are priorities necessary when boundaries overlap?",
+"line": "3. Why are priorities necessary when boundaries overlap?",
+"ctx": [
+"Before completing the lab quiz, reflect on the following:",
+"1. What is the fundamental difference between a regular and sub-blocked block",
+"model?",
+"2. Why are boundaries required in block modeling?"
+]
+},
+{
+"id": "b8e46912b9",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "How does block size affect both resolution and uncertainty?",
+"line": "4. How does block size affect both resolution and uncertainty?",
+"ctx": [
+"1. What is the fundamental difference between a regular and sub-blocked block",
+"model?",
+"2. Why are boundaries required in block modeling?",
+"3. Why are priorities necessary when boundaries overlap?"
+]
+},
+{
+"id": "96655a97e4",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "Why should a block model be interpreted as an estimate?",
+"line": "5. Why should a block model be interpreted as an estimate?",
+"ctx": [
+"model?",
+"2. Why are boundaries required in block modeling?",
+"3. Why are priorities necessary when boundaries overlap?",
+"4. How does block size affect both resolution and uncertainty?"
+]
+},
+{
+"id": "f0a529b676",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "How are variability and uncertainty represented in a block model?",
+"line": "6. How are variability and uncertainty represented in a block model?",
+"ctx": [
+"2. Why are boundaries required in block modeling?",
+"3. Why are priorities necessary when boundaries overlap?",
+"4. How does block size affect both resolution and uncertainty?",
+"5. Why should a block model be interpreted as an estimate?"
+]
+},
+{
+"id": "7d7cc0f37d",
+"doc": "pdf_lab7",
+"title": "Lab 7 instructions: Block Modeling",
+"page": 13,
+"sec": "Reflection",
+"q": "How can engineering assumptions influence model outcomes?",
+"line": "7. How can engineering assumptions influence model outcomes?",
+"ctx": [
+"3. Why are priorities necessary when boundaries overlap?",
+"4. How does block size affect both resolution and uncertainty?",
+"5. Why should a block model be interpreted as an estimate?",
+"6. How are variability and uncertainty represented in a block model?"
+]
+},
+{
+"id": "1e779df9c6",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 1,
+"sec": "Overview",
+"q": "How should grades be assigned to locations where no samples exist?",
+"line": "How should grades be assigned to locations where no samples exist?",
+"ctx": [
+"In previous labs, you created and validated a drillhole database, visualized geological",
+"relationships, developed geological domains, generated composite samples, and",
+"constructed block models. You now face a new challenge:"
+]
+},
+{
+"id": "48df70c676",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 1,
+"sec": "Overview",
+"q": "Are estimated block grades observations or interpretations?",
+"line": "Are estimated block grades observations or interpretations?",
+"ctx": [
+"in the Raven Ridge block model. You will define estimation parameters, construct search",
+"neighborhoods, visualize estimation results, and investigate how estimation assumptions",
+"influence block grades.",
+"Throughout the lab, consider the following question:"
+]
+},
+{
+"id": "4bbdf0b36a",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 2,
+"sec": "Part A: Why Estimate Grades?",
+"q": "What grade would we reasonably expect at this location based on nearby data?",
+"line": "What grade would we reasonably expect at this location based on nearby data?",
+"ctx": [
+"Drillholes only provide information where samples have been collected.",
+"Resource models, however, require estimates for locations where no direct measurements",
+"exist.",
+"Grade estimation attempts to answer:"
+]
+},
+{
+"id": "2bfafbdae1",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 2,
+"sec": "Part A: Why Estimate Grades?",
+"q": "Why can block grades not be measured directly?",
+"line": "Why can block grades not be measured directly?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "9c00d7d4da",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 2,
+"sec": "Part A: Why Estimate Grades?",
+"q": "Why might nearby samples provide more useful information than distant samples?",
+"line": "Why might nearby samples provide more useful information than distant samples?",
+"ctx": [
+"",
+"",
+"",
+"Why can block grades not be measured directly?"
+]
+},
+{
+"id": "f36cbad1c3",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 2,
+"sec": "Part A: Why Estimate Grades?",
+"q": "Under what circumstances could distance become a poor predictor of similarity?",
+"line": "Under what circumstances could distance become a poor predictor of similarity?",
+"ctx": [
+"",
+"",
+"Why can block grades not be measured directly?",
+"Why might nearby samples provide more useful information than distant samples?"
+]
+},
+{
+"id": "a2052954fc",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 4,
+"sec": "Geological Filter",
+"q": "Why should rd blocks be estimated using rd composites?",
+"line": "Why should rd blocks be estimated using rd composites?",
+"ctx": [
+"This ensures only rd composites participate in the estimate.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "dc65e9352a",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 4,
+"sec": "Geological Filter",
+"q": "What could happen if samples from different geological domains were combined?",
+"line": "What could happen if samples from different geological domains were combined?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why should rd blocks be estimated using rd composites?"
+]
+},
+{
+"id": "23692ce16d",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Understanding IDS",
+"q": "Which sample should have the greatest influence on an estimate?",
+"line": "Which sample should have the greatest influence on an estimate?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "c55d9d80aa",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Understanding IDS",
+"q": "What happens when the exponent is increased?",
+"line": "What happens when the exponent is increased?",
+"ctx": [
+"",
+"",
+"",
+"Which sample should have the greatest influence on an estimate?"
+]
+},
+{
+"id": "0892570a07",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Understanding IDS",
+"q": "How might IDS differ from simply calculating an average grade?",
+"line": "How might IDS differ from simply calculating an average grade?",
+"ctx": [
+"",
+"",
+"Which sample should have the greatest influence on an estimate?",
+"What happens when the exponent is increased?"
+]
+},
+{
+"id": "55fc39fbfc",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Why Search Neighborhoods Matter",
+"q": "Why should search geometry generally reflect deposit geometry?",
+"line": "Why should search geometry generally reflect deposit geometry?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "1d8aa9fa27",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Why Search Neighborhoods Matter",
+"q": "What could happen if the search distance is excessively large?",
+"line": "What could happen if the search distance is excessively large?",
+"ctx": [
+"",
+"",
+"",
+"Why should search geometry generally reflect deposit geometry?"
+]
+},
+{
+"id": "eb811a97b1",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Why Search Neighborhoods Matter",
+"q": "Would using more samples always improve an estimate?",
+"line": "Would using more samples always improve an estimate?",
+"ctx": [
+"",
+"",
+"Why should search geometry generally reflect deposit geometry?",
+"What could happen if the search distance is excessively large?"
+]
+},
+{
+"id": "2aa52853aa",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 6,
+"sec": "Why Search Neighborhoods Matter",
+"q": "How does this relate to Module 10's discussion of redundancy?",
+"line": "How does this relate to Module 10's discussion of redundancy?",
+"ctx": [
+"",
+"Why should search geometry generally reflect deposit geometry?",
+"What could happen if the search distance is excessively large?",
+"Would using more samples always improve an estimate?"
+]
+},
+{
+"id": "3c25e3f4cc",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 8,
+"sec": "Part H: Estimating the alt_smk Domain",
+"q": "Should all domains necessarily use identical estimation settings?",
+"line": "Should all domains necessarily use identical estimation settings?",
+"ctx": [
+"Review the percentage of estimated blocks.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "d64d8424a7",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 8,
+"sec": "Part H: Estimating the alt_smk Domain",
+"q": "What geological factors might justify different search parameters?",
+"line": "What geological factors might justify different search parameters?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Should all domains necessarily use identical estimation settings?"
+]
+},
+{
+"id": "0ac2154cc7",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 9,
+"sec": "Part I: Visualizing Estimated Grades",
+"q": "Do the highest estimated grades correspond directly to the highest sample grades?",
+"line": "Do the highest estimated grades correspond directly to the highest sample grades?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "7a71327108",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 9,
+"sec": "Part I: Visualizing Estimated Grades",
+"q": "Why or why not?",
+"line": "Why or why not?",
+"ctx": [
+"",
+"",
+"",
+"Do the highest estimated grades correspond directly to the highest sample grades?"
+]
+},
+{
+"id": "322a89ecf5",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 9,
+"sec": "Part I: Visualizing Estimated Grades",
+"q": "Do the estimated grades appear smoother than the sample data?",
+"line": "Do the estimated grades appear smoother than the sample data?",
+"ctx": [
+"",
+"",
+"Do the highest estimated grades correspond directly to the highest sample grades?",
+"Why or why not?"
+]
+},
+{
+"id": "22426b8bfa",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 10,
+"sec": "Part J: Visualizing the Search Ellipsoid",
+"q": "Why is the ellipsoid elongated in some directions?",
+"line": "Why is the ellipsoid elongated in some directions?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "e85883538d",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 10,
+"sec": "Part J: Visualizing the Search Ellipsoid",
+"q": "Which direction appears to have the greatest continuity?",
+"line": "Which direction appears to have the greatest continuity?",
+"ctx": [
+"",
+"",
+"",
+"Why is the ellipsoid elongated in some directions?"
+]
+},
+{
+"id": "bb7c730c28",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 10,
+"sec": "Part J: Visualizing the Search Ellipsoid",
+"q": "How does the displayed ellipsoid reflect geological interpretation?",
+"line": "How does the displayed ellipsoid reflect geological interpretation?",
+"ctx": [
+"",
+"",
+"Why is the ellipsoid elongated in some directions?",
+"Which direction appears to have the greatest continuity?"
+]
+},
+{
+"id": "7fe5d9ba89",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 12,
+"sec": "Explain Estimation",
+"q": "Which samples have the greatest influence?",
+"line": "Which samples have the greatest influence?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "758696c99d",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 12,
+"sec": "Explain Estimation",
+"q": "How does distance affect sample weight?",
+"line": "How does distance affect sample weight?",
+"ctx": [
+"",
+"",
+"Which samples have the greatest influence?",
+"Why?"
+]
+},
+{
+"id": "6070d7abea",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 12,
+"sec": "Explain Estimation",
+"q": "Does the estimate represent a measured value or an inferred value?",
+"line": "Does the estimate represent a measured value or an inferred value?",
+"ctx": [
+"",
+"Which samples have the greatest influence?",
+"Why?",
+"How does distance affect sample weight?"
+]
+},
+{
+"id": "d824455853",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 12,
+"sec": "Professional Reflection",
+"q": "Could both estimates be technically reasonable?",
+"line": "Could both estimates be technically reasonable?",
+"ctx": [
+"",
+"different search distances",
+"different search orientations",
+"different minimum sample requirements"
+]
+},
+{
+"id": "881a4441ce",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 12,
+"sec": "Professional Reflection",
+"q": "How would you justify your selected parameters in a technical report?",
+"line": "How would you justify your selected parameters in a technical report?",
+"ctx": [
+"different search distances",
+"different search orientations",
+"different minimum sample requirements",
+"Could both estimates be technically reasonable?"
+]
+},
+{
+"id": "758d8e4cef",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 14,
+"sec": "Part M: Converting Grades to Ounces per Short Ton",
+"q": "Why is unit consistency important?",
+"line": "Why is unit consistency important?",
+"ctx": [
+"Use Block Inquiry to verify results.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "c9ef3793d1",
+"doc": "pdf_lab8",
+"title": "Lab 8 instructions: Grade Estimation (IDS)",
+"page": 14,
+"sec": "Part M: Converting Grades to Ounces per Short Ton",
+"q": "What errors could arise from incorrect unit conversions?",
+"line": "What errors could arise from incorrect unit conversions?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why is unit consistency important?"
+]
+},
+{
+"id": "6de304cd4a",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 1,
+"sec": "Overview",
+"q": "How do we know whether our estimates are reasonable?",
+"line": "How do we know whether our estimates are reasonable?",
+"ctx": [
+"In previous labs, you created geological domains, generated composites, constructed a",
+"block model, and estimated grades using inverse distance weighting. Every one of those",
+"steps involved assumptions and interpretation.",
+"A critical question remains:"
+]
+},
+{
+"id": "57f0d99525",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 1,
+"sec": "Overview",
+"q": "How can we distinguish between a model that looks reasonable and a model that is supported by the data?",
+"line": "supported by the data?",
+"ctx": [
+"comparisons, cross-validation, and variography. You will investigate how grades change",
+"from assays to composites to block estimates, assess estimation error, and quantify spatial",
+"continuity using variograms.",
+"Throughout the lab, consider the following question:"
+]
+},
+{
+"id": "c58f49219b",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 2,
+"sec": "Connection to Modules 06-09",
+"q": "Why should resource models be validated?",
+"line": "Why should resource models be validated?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "7cdbeb9552",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 2,
+"sec": "Connection to Modules 06-09",
+"q": "Does an estimated grade automatically mean it is correct?",
+"line": "Does an estimated grade automatically mean it is correct?",
+"ctx": [
+"",
+"",
+"",
+"Why should resource models be validated?"
+]
+},
+{
+"id": "432ee5846b",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 2,
+"sec": "Connection to Modules 06-09",
+"q": "What evidence could increase confidence in a model?",
+"line": "What evidence could increase confidence in a model?",
+"ctx": [
+"",
+"",
+"Why should resource models be validated?",
+"Does an estimated grade automatically mean it is correct?"
+]
+},
+{
+"id": "8c42518b4d",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 4,
+"sec": "Straight Composites",
+"q": "Why should the means be similar?",
+"line": "Why should the means be similar?",
+"ctx": [
+"Compare results to assay statistics.",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "f24b67934e",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 4,
+"sec": "Straight Composites",
+"q": "Why might the variances differ?",
+"line": "Why might the variances differ?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why should the means be similar?"
+]
+},
+{
+"id": "99724217ed",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 5,
+"sec": "Domain Statistics",
+"q": "Which domain appears more variable?",
+"line": "Which domain appears more variable?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "a937a98a19",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 5,
+"sec": "Domain Statistics",
+"q": "Which domain appears more predictable?",
+"line": "Which domain appears more predictable?",
+"ctx": [
+"",
+"",
+"",
+"Which domain appears more variable?"
+]
+},
+{
+"id": "37204e63a3",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 5,
+"sec": "Domain Statistics",
+"q": "How might this affect estimation confidence?",
+"line": "How might this affect estimation confidence?",
+"ctx": [
+"",
+"",
+"Which domain appears more variable?",
+"Which domain appears more predictable?"
+]
+},
+{
+"id": "979e16eab9",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 5,
+"sec": "Block Model Statistics",
+"q": "Do block grades appear smoother than composite grades?",
+"line": "Do block grades appear smoother than composite grades?",
+"ctx": [
+"rd",
+"alt_smk",
+"Reflection",
+""
+]
+},
+{
+"id": "15d5809cf0",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 6,
+"sec": "Block Model Statistics",
+"q": "Why might smoothing cause high-grade zones to appear less extreme?",
+"line": "Why might smoothing cause high-grade zones to appear less extreme?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "ccf9244d4b",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 6,
+"sec": "Block Model Statistics",
+"q": "Is smoothing always beneficial?",
+"line": "Is smoothing always beneficial?",
+"ctx": [
+"",
+"",
+"",
+"Why might smoothing cause high-grade zones to appear less extreme?"
+]
+},
+{
+"id": "4b2082d73c",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 6,
+"sec": "Block Model Statistics",
+"q": "Is reduced variability necessarily an improvement?",
+"line": "Is reduced variability necessarily an improvement?",
+"ctx": [
+"",
+"",
+"Why might smoothing cause high-grade zones to appear less extreme?",
+"Is smoothing always beneficial?"
+]
+},
+{
+"id": "fd480cb4e0",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 6,
+"sec": "Block Model Statistics",
+"q": "How does this relate to Module 10's discussion of smoothing?",
+"line": "How does this relate to Module 10's discussion of smoothing?",
+"ctx": [
+"",
+"Why might smoothing cause high-grade zones to appear less extreme?",
+"Is smoothing always beneficial?",
+"Is reduced variability necessarily an improvement?"
+]
+},
+{
+"id": "7c2329aefe",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "Are estimated values identical to actual values?",
+"line": "Are estimated values identical to actual values?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "597f1f0a02",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "Why or why not?",
+"line": "Why or why not?",
+"ctx": [
+"",
+"",
+"",
+"Are estimated values identical to actual values?"
+]
+},
+{
+"id": "d124a4ab22",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 9,
+"sec": "Reviewing Results",
+"q": "What does estimation error tell us?",
+"line": "What does estimation error tell us?",
+"ctx": [
+"",
+"",
+"Are estimated values identical to actual values?",
+"Why or why not?"
+]
+},
+{
+"id": "645c39969f",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 11,
+"sec": "Part F: Experimental Variography (alt_smk)",
+"q": "What does low semivariance indicate?",
+"line": "What does low semivariance indicate?",
+"ctx": [
+"Reflection",
+"",
+"",
+""
+]
+},
+{
+"id": "c341768108",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 11,
+"sec": "Part F: Experimental Variography (alt_smk)",
+"q": "What does increasing semivariance indicate?",
+"line": "What does increasing semivariance indicate?",
+"ctx": [
+"",
+"",
+"",
+"What does low semivariance indicate?"
+]
+},
+{
+"id": "3a9b96f50f",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 11,
+"sec": "Part F: Experimental Variography (alt_smk)",
+"q": "What does the variogram suggest about continuity?",
+"line": "What does the variogram suggest about continuity?",
+"ctx": [
+"",
+"",
+"What does low semivariance indicate?",
+"What does increasing semivariance indicate?"
+]
+},
+{
+"id": "2ffe20d199",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 11,
+"sec": "Part G: Nugget Estimation (alt_smk)",
+"q": "What does a large nugget imply?",
+"line": "What does a large nugget imply?",
+"ctx": [
+"≈ 0.60",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "28a30cc1e8",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 11,
+"sec": "Part G: Nugget Estimation (alt_smk)",
+"q": "What could cause short-range variability?",
+"line": "What could cause short-range variability?",
+"ctx": [
+"Reflection",
+"",
+"",
+"What does a large nugget imply?"
+]
+},
+{
+"id": "d220f898c9",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 12,
+"sec": "Part H: Experimental Variography (rd)",
+"q": "Why is the rd nugget much lower?",
+"line": "Why is the rd nugget much lower?",
+"ctx": [
+"≈ 0.10",
+"Reflection",
+"",
+""
+]
+},
+{
+"id": "395b1d4548",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 12,
+"sec": "Part H: Experimental Variography (rd)",
+"q": "Which domain appears more continuous?",
+"line": "Which domain appears more continuous?",
+"ctx": [
+"Reflection",
+"",
+"",
+"Why is the rd nugget much lower?"
+]
+},
+{
+"id": "92c5d267bc",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 13,
+"sec": "Part I: Variogram Modeling",
+"q": "Why must a model variogram be created?",
+"line": "Why must a model variogram be created?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "3f4f549f98",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 13,
+"sec": "Part I: Variogram Modeling",
+"q": "Why are experimental points alone insufficient?",
+"line": "Why are experimental points alone insufficient?",
+"ctx": [
+"",
+"",
+"",
+"Why must a model variogram be created?"
+]
+},
+{
+"id": "d4d79852a8",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 13,
+"sec": "Part I: Variogram Modeling",
+"q": "Which domain has greater continuity?",
+"line": "Which domain has greater continuity?",
+"ctx": [
+"",
+"",
+"Why must a model variogram be created?",
+"Why are experimental points alone insufficient?"
+]
+},
+{
+"id": "234f2d572d",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 13,
+"sec": "Part I: Variogram Modeling",
+"q": "Which domain exhibits more short-range variability?",
+"line": "Which domain exhibits more short-range variability?",
+"ctx": [
+"",
+"Why must a model variogram be created?",
+"Why are experimental points alone insufficient?",
+"Which domain has greater continuity?"
+]
+},
+{
+"id": "88304f2f23",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 13,
+"sec": "Part J: Comparing Domains",
+"q": "Which domain appears easier to estimate?",
+"line": "Which domain appears easier to estimate?",
+"ctx": [
+"rd",
+"alt_smk",
+"Reflection",
+""
+]
+},
+{
+"id": "f7563ee738",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 14,
+"sec": "Part J: Comparing Domains",
+"q": "Which domain likely contains greater uncertainty?",
+"line": "Which domain likely contains greater uncertainty?",
+"ctx": [
+"",
+""
+]
+},
+{
+"id": "2e179fa7ab",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 14,
+"sec": "Part J: Comparing Domains",
+"q": "How do statistical variability and spatial continuity relate?",
+"line": "How do statistical variability and spatial continuity relate?",
+"ctx": [
+"",
+"",
+"Which domain likely contains greater uncertainty?"
+]
+},
+{
+"id": "b89a344508",
+"doc": "pdf_lab9",
+"title": "Lab 9 instructions: Resource Model Statistics and Variograms",
+"page": 14,
+"sec": "Professional Reflection",
+"q": "Two resource modelers could produce different variogram models from the same experimental variogram. Could both models be reasonable? If so, what information would you provide to justify your interpretation?",
+"line": "would you provide to justify your interpretation?",
+"ctx": [
+"Which domain likely contains greater uncertainty?",
+"How do statistical variability and spatial continuity relate?",
+""
+]
+},
+{
+"id": "4c523f92af",
+"doc": "pdf_module1",
+"title": "Module 01 notes: What Is Ore?",
+"page": 4,
+"sec": "7. Resource ≠ Reserve",
+"q": "Concept Core Question Resource Might this material eventually be economic?",
+"line": "Resource Might this material eventually be economic?",
+"ctx": [
+"",
+"Probable Mineral Reserve – derived mainly from Indicated Resources",
+"Proven Mineral Reserve – derived from Measured Resources, with higher",
+"confidence in Modifying Factors"
+]
+},
+{
+"id": "ea08a0d585",
+"doc": "pdf_module1",
+"title": "Module 01 notes: What Is Ore?",
+"page": 4,
+"sec": "7. Resource ≠ Reserve",
+"q": "Reserve Is this material economic to mine now, under defined conditions?",
+"line": "Reserve Is this material economic to mine now, under defined conditions?",
+"ctx": [
+"Proven Mineral Reserve – derived from Measured Resources, with higher",
+"confidence in Modifying Factors",
+"Concept Core Question",
+"Resource Might this material eventually be economic?"
+]
+},
+{
+"id": "377d97c787",
+"doc": "pdf_module1",
+"title": "Module 01 notes: What Is Ore?",
+"page": 5,
+"sec": "Final Note",
+"q": "Is it possible for a geologically excellent deposit to never become ore? Why?",
+"line": "Is it possible for a geologically excellent deposit to never become ore? Why?",
+"ctx": [
+"variography",
+"kriging",
+"economic evaluation",
+"None of these remove uncertainty. They help you manage and communicate it responsibly."
+]
+},
+{
+"id": "859b8690b3",
+"doc": "pdf_module10",
+"title": "Module 10 notes: From Statistics to Spatial Thinking",
+"page": 1,
+"sec": "1. Big Idea",
+"q": "How do we estimate values at specific locations when data are spatially related?",
+"line": "How do we estimate values at specific locations when data are spatially related?",
+"ctx": [
+"So far, we have treated data as independent samples from a population.",
+"Now we ask a different question:"
+]
+},
+{
+"id": "fea6287c30",
+"doc": "pdf_module10",
+"title": "Module 10 notes: From Statistics to Spatial Thinking",
+"page": 4,
+"sec": "Important Limitations",
+"q": "How many samples?",
+"line": "4. How many samples?",
+"ctx": [
+"",
+"",
+"clustered samples get counted multiple times",
+"may overweight certain areas"
+]
+},
+{
+"id": "762b0cc43a",
+"doc": "pdf_module10",
+"title": "Module 10 notes: From Statistics to Spatial Thinking",
+"page": 4,
+"sec": "Key Question",
+"q": "How reliable is our estimate?",
+"line": "How reliable is our estimate?",
+"ctx": [
+"clustered samples may add little information",
+"Key Insight",
+"Simple distance weighting is intuitive—but not optimal"
+]
+},
+{
+"id": "44e1d5f66f",
+"doc": "pdf_module10",
+"title": "Module 10 notes: From Statistics to Spatial Thinking",
+"page": 7,
+"sec": "Next Step (Module 11)",
+"q": "Key Question How do we choose the best weights?",
+"line": "How do we choose the best weights?",
+"ctx": []
+},
+{
+"id": "2c65f53efd",
+"doc": "pdf_module11",
+"title": "Module 11 notes: Variograms and Kriging",
+"page": 1,
+"sec": "New Problem",
+"q": "How do we quantify and use these spatial relationships to improve estimates?",
+"line": "How do we quantify and use these spatial relationships to improve estimates?",
+"ctx": [
+"",
+"values are spatially related",
+"distance affects similarity",
+"estimation depends on location"
+]
+},
+{
+"id": "1bbc736054",
+"doc": "pdf_module11",
+"title": "Module 11 notes: Variograms and Kriging",
+"page": 5,
+"sec": "Kriging (Conceptual)",
+"q": "What is kriging?",
+"line": "What is kriging?",
+"ctx": [
+" weighting samples by distance",
+" accounting for redundancy",
+"Variograms tell us how much each sample should influence an estimate"
+]
+},
+{
+"id": "59e6acaac1",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 1,
+"sec": "New Question",
+"q": "How should we weight samples to produce the most reliable estimate?",
+"line": "How should we weight samples to produce the most reliable estimate?",
+"ctx": [
+"variograms measure spatial structure",
+"range defines the distance of influence",
+"spatial relationships can be modeled mathematically",
+"Knowing that samples are related in space:"
+]
+},
+{
+"id": "9a8d8cd55b",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 3,
+"sec": "Review: Weighted Average Estimation",
+"q": "But how do we know whether those weights are good?",
+"line": "But how do we know whether those weights are good?",
+"ctx": [
+" inverse distance squared",
+"The Problem",
+"These methods require us to choose weights."
+]
+},
+{
+"id": "7b3aafc3c5",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 5,
+"sec": "Simple Kriging Example",
+"q": "What Should You Learn From This Example?",
+"line": "What Should You Learn From This Example?",
+"ctx": [
+" sample-to-sample distances",
+"These distances are converted into semivariances using the variogram. The semivariances",
+"are then used to solve for the kriging weights.",
+"In this example, the model variogram is \\(\\gamma (0)= 0\\) and \\(\\gamma(h) = 0.0016h^{1.25}\\)"
+]
+},
+{
+"id": "cd890e6341",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 7,
+"sec": "Problem with Simple Kriging",
+"q": "Why Is This a Problem?",
+"line": "Why Is This a Problem?",
+"ctx": [
+"Example:",
+"w₁ + w₂ + w₃ = 0.9451",
+"rather than 1.0."
+]
+},
+{
+"id": "b66256e709",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 11,
+"sec": "Think About It",
+"q": "How would inverse distance weighting treat those samples?",
+"line": "How would inverse distance weighting treat those samples?",
+"ctx": [
+"Suppose two samples are very close to one another and both are close to the target",
+"location.",
+"",
+""
+]
+},
+{
+"id": "e96a45d8b5",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 11,
+"sec": "Think About It",
+"q": "How would kriging treat those samples?",
+"line": "How would kriging treat those samples?",
+"ctx": [
+"location.",
+"",
+"",
+"How would inverse distance weighting treat those samples?"
+]
+},
+{
+"id": "45de441a3d",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 12,
+"sec": "11. Engineering Significance",
+"q": "How reliable is the estimate?",
+"line": "How reliable is the estimate?",
+"ctx": [
+"",
+"",
+"",
+""
+]
+},
+{
+"id": "e38f6987b1",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 12,
+"sec": "11. Engineering Significance",
+"q": "Is additional drilling needed?",
+"line": "Is additional drilling needed?",
+"ctx": [
+"",
+"",
+"",
+"How reliable is the estimate?"
+]
+},
+{
+"id": "4418d47ed2",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 12,
+"sec": "11. Engineering Significance",
+"q": "What resource category is appropriate?",
+"line": "What resource category is appropriate?",
+"ctx": [
+"",
+"",
+"How reliable is the estimate?",
+"Is additional drilling needed?"
+]
+},
+{
+"id": "a3a0c7f34f",
+"doc": "pdf_module12",
+"title": "Module 12 notes: Kriging and Optimal Estimation",
+"page": 12,
+"sec": "11. Engineering Significance",
+"q": "What decision risk exists?",
+"line": "What decision risk exists?",
+"ctx": [
+"",
+"How reliable is the estimate?",
+"Is additional drilling needed?",
+"What resource category is appropriate?"
+]
+},
+{
+"id": "535f2e1e19",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "Country and Institutional Environment",
+"q": "What country is the project in?",
+"line": "What country is the project in?",
+"ctx": [
+"Key contextual questions include:",
+"",
+""
+]
+},
+{
+"id": "801dee34a0",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "Country and Institutional Environment",
+"q": "Is it a new jurisdiction for the company?",
+"line": "Is it a new jurisdiction for the company?",
+"ctx": [
+"Key contextual questions include:",
+"",
+"",
+"What country is the project in?"
+]
+},
+{
+"id": "978b620e75",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "History and Community Response",
+"q": "What projects have existed previously?",
+"line": "What projects have existed previously?",
+"ctx": [
+"chains, and emergency response. Remote projects must typically offer much higher value to",
+"justify these risks.",
+"",
+""
+]
+},
+{
+"id": "8425578ad1",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "History and Community Response",
+"q": "How were they received by local communities?",
+"line": "How were they received by local communities?",
+"ctx": [
+"justify these risks.",
+"",
+"",
+"What projects have existed previously?"
+]
+},
+{
+"id": "54f5e72175",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "Environmental and Regulatory Climate",
+"q": "Is the environment considered environmentally valuable or sensitive?",
+"line": "Is the environment considered environmentally valuable or sensitive?",
+"ctx": [
+"Mining projects can be disruptive. Hostility or distrust can materially alter timelines, costs,",
+"and outcomes.",
+"",
+""
+]
+},
+{
+"id": "0a09e0dfb1",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "Environmental and Regulatory Climate",
+"q": "Are permitting requirements clear and stable?",
+"line": "Are permitting requirements clear and stable?",
+"ctx": [
+"and outcomes.",
+"",
+"",
+"Is the environment considered environmentally valuable or sensitive?"
+]
+},
+{
+"id": "e331fab36e",
+"doc": "pdf_module2",
+"title": "Module 02 notes: Project Context, Mapping, and Exploration",
+"page": 2,
+"sec": "Competing Projects",
+"q": "Are other large projects competing for labor, infrastructure, or political attention?",
+"line": "Are other large projects competing for labor, infrastructure, or political attention?",
+"ctx": [
+"Large projects require large numbers of skilled workers. Overestimating local labor capacity",
+"is a common source of error.",
+""
+]
+},
+{
+"id": "2c14be1c01",
+"doc": "pdf_module3",
+"title": "Module 03 notes: Engineering Studies, Bias, and Geostatistical Foundations",
+"page": 1,
+"sec": "1. Why Engineering Studies Exist",
+"q": "Is it reasonable to commit more time, capital, and credibility to this project?",
+"line": "Is it reasonable to commit more time, capital, and credibility to this project?",
+"ctx": [
+"Once a project’s geological potential and contextual environment are understood,",
+"engineering studies are used to evaluate technical feasibility and economic viability. At",
+"their core, engineering studies inform a single question:"
+]
+},
+{
+"id": "88a0b96dae",
+"doc": "pdf_module5",
+"title": "Module 05 notes: Mining Disclosure Rules, Reporting, and Professional Responsibility",
+"page": 8,
+"sec": "17. A Simple Test of Understanding",
+"q": "If you changed price, recovery, or cut-off—how would the reported result change?",
+"line": "If you changed price, recovery, or cut-off—how would the reported result change?",
+"ctx": [
+"They do not eliminate uncertainty",
+"They do not prevent bias",
+"Disclosure rules ensure that incorrect assumptions can be identified—if someone is willing",
+"to look."
+]
+},
+{
+"id": "754bda3bae",
+"doc": "pdf_module7",
+"title": "Module 07 notes: Descriptive Statistics and Linear Relationships",
+"page": 1,
+"sec": "1. Introduction",
+"q": "How do we know whether our estimates are reasonable?",
+"line": "How do we know whether our estimates are reasonable?",
+"ctx": [
+"combine data (compositing),",
+"represent deposits (block models), and",
+"estimate unknown values (inverse distance).",
+"A key question remains:"
+]
+},
+{
+"id": "38e4847d3c",
+"doc": "pdf_module8",
+"title": "Module 08 notes: Inferential Statistics and Confidence Intervals",
+"page": 1,
+"sec": "1. Introduction",
+"q": "How confident are we in those estimates?",
+"line": "How confident are we in those estimates?",
+"ctx": [
+"described data (descriptive statistics)",
+"built relationships (regression)",
+"estimated values (block models, IDW)",
+"A key question remains:"
+]
+},
+{
+"id": "9fa76e134c",
+"doc": "pdf_module9",
+"title": "Module 09 notes: Grade–Tonnage Relationships and Skewed Data",
+"page": 1,
+"sec": "1. Big Idea",
+"q": "How much of the deposit is economic—and at what grade?",
+"line": "How much of the deposit is economic—and at what grade?",
+"ctx": [
+"In mineral evaluation, we want to answer:"
+]
+},
+{
+"id": "624dec74b6",
+"doc": "pdf_module9",
+"title": "Module 09 notes: Grade–Tonnage Relationships and Skewed Data",
+"page": 1,
+"sec": "2. Selection and Cutoff Values",
+"q": "What is a cutoff?",
+"line": "What is a cutoff?",
+"ctx": [
+"Key Tool",
+"Grade–tonnage curves describe how grade and tonnage change with cutoff."
+]
+},
+{
+"id": "d6348d903b",
+"doc": "pdf_module9",
+"title": "Module 09 notes: Grade–Tonnage Relationships and Skewed Data",
+"page": 1,
+"sec": "2. Selection and Cutoff Values",
+"q": "What fraction of the deposit is above the cutoff?",
+"line": "1. What fraction of the deposit is above the cutoff?",
+"ctx": [
+"A cutoff grade \\(g_{c}\\) defines the minimum value considered economic.",
+"Key Questions",
+"For any cutoff \\(g_{c}\\) , we want to know:"
+]
+},
+{
+"id": "830e77233b",
+"doc": "pdf_module9",
+"title": "Module 09 notes: Grade–Tonnage Relationships and Skewed Data",
+"page": 1,
+"sec": "2. Selection and Cutoff Values",
+"q": "What is the average grade of that material?",
+"line": "2. What is the average grade of that material?",
+"ctx": [
+"Key Questions",
+"For any cutoff \\(g_{c}\\) , we want to know:",
+"1. What fraction of the deposit is above the cutoff?"
+]
+},
+{
+"id": "59cdbc6efd",
+"doc": "pdf_module9",
+"title": "Module 09 notes: Grade–Tonnage Relationships and Skewed Data",
+"page": 2,
+"sec": "5. Lognormal Distribution",
+"q": "Why transform?",
+"line": "Why transform?",
+"ctx": [
+"If values are skewed:",
+"\\[\\ln(g) \\sim N(\\mu,\\sigma)\\]",
+"μ and σ are the mean and standard deviation of the transformed data."
+]
+},
+{
+"id": "49e198043e",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 2,
+"sec": "Prepare Responses to the Following",
+"q": "What are the most important remaining uncertainties?",
+"line": "1. What are the most important remaining uncertainties?",
+"ctx": [
+"You are the Qualified Person review panel. Your job is not to prove the project is perfect.",
+"Your responsibility is to determine whether the estimate is technically defensible and",
+"suitable for public disclosure."
+]
+},
+{
+"id": "b29c68d477",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 2,
+"sec": "Prepare Responses to the Following",
+"q": "What additional information would you request before signing?",
+"line": "2. What additional information would you request before signing?",
+"ctx": [
+"You are the Qualified Person review panel. Your job is not to prove the project is perfect.",
+"Your responsibility is to determine whether the estimate is technically defensible and",
+"suitable for public disclosure.",
+"1. What are the most important remaining uncertainties?"
+]
+},
+{
+"id": "d492f70e40",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 2,
+"sec": "Prepare Responses to the Following",
+"q": "Would you sign the report today? Why or why not?",
+"line": "3. Would you sign the report today? Why or why not?",
+"ctx": [
+"Your responsibility is to determine whether the estimate is technically defensible and",
+"suitable for public disclosure.",
+"1. What are the most important remaining uncertainties?",
+"2. What additional information would you request before signing?"
+]
+},
+{
+"id": "a6c1becc61",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 2,
+"sec": "Prepare Responses to the Following",
+"q": "What questions will you ask Management?",
+"line": "4. What questions will you ask Management?",
+"ctx": [
+"suitable for public disclosure.",
+"1. What are the most important remaining uncertainties?",
+"2. What additional information would you request before signing?",
+"3. Would you sign the report today? Why or why not?"
+]
+},
+{
+"id": "05ea64e632",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "Why should the company proceed with public disclosure?",
+"line": "1. Why should the company proceed with public disclosure?",
+"ctx": [
+"You represent company management and the board of directors.",
+"Your goal is to advance the project toward future studies and public disclosure while",
+"demonstrating that the project is sufficiently understood."
+]
+},
+{
+"id": "866c0787a4",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "Why are the remaining uncertainties acceptable?",
+"line": "2. Why are the remaining uncertainties acceptable?",
+"ctx": [
+"You represent company management and the board of directors.",
+"Your goal is to advance the project toward future studies and public disclosure while",
+"demonstrating that the project is sufficiently understood.",
+"1. Why should the company proceed with public disclosure?"
+]
+},
+{
+"id": "98f48f79de",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "What value does disclosure create?",
+"line": "3. What value does disclosure create?",
+"ctx": [
+"Your goal is to advance the project toward future studies and public disclosure while",
+"demonstrating that the project is sufficiently understood.",
+"1. Why should the company proceed with public disclosure?",
+"2. Why are the remaining uncertainties acceptable?"
+]
+},
+{
+"id": "3084c54af4",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "How will you respond to criticism regarding the fault zones and metallurgical uncertainty?",
+"line": "4. How will you respond to criticism regarding the fault zones and metallurgical uncertainty?",
+"ctx": [
+"demonstrating that the project is sufficiently understood.",
+"1. Why should the company proceed with public disclosure?",
+"2. Why are the remaining uncertainties acceptable?",
+"3. What value does disclosure create?"
+]
+},
+{
+"id": "882ab8fc97",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "What concerns you most about the estimate?",
+"line": "1. What concerns you most about the estimate?",
+"ctx": [
+"You have been hired as independent technical reviewers.",
+"Your role is to challenge assumptions, identify weaknesses, and ensure the estimate is",
+"supported by the available information."
+]
+},
+{
+"id": "24ea94f171",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "What assumptions require further scrutiny?",
+"line": "2. What assumptions require further scrutiny?",
+"ctx": [
+"You have been hired as independent technical reviewers.",
+"Your role is to challenge assumptions, identify weaknesses, and ensure the estimate is",
+"supported by the available information.",
+"1. What concerns you most about the estimate?"
+]
+},
+{
+"id": "d38aa0974b",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "What additional work would you recommend?",
+"line": "3. What additional work would you recommend?",
+"ctx": [
+"Your role is to challenge assumptions, identify weaknesses, and ensure the estimate is",
+"supported by the available information.",
+"1. What concerns you most about the estimate?",
+"2. What assumptions require further scrutiny?"
+]
+},
+{
+"id": "234305f7f8",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "If this estimate is publicly disclosed today, what is the most likely reason it could require revision in the future?",
+"line": "revision in the future?",
+"ctx": [
+"supported by the available information.",
+"1. What concerns you most about the estimate?",
+"2. What assumptions require further scrutiny?",
+"3. What additional work would you recommend?"
+]
+},
+{
+"id": "9a4d6de462",
+"doc": "pdf_qualifiedpersonreviewboa",
+"title": "Activity: Qualified Person Review Board (Eagle Mountain)",
+"page": 3,
+"sec": "Prepare Responses to the Following",
+"q": "What questions will you ask Management and the QP Panel?",
+"line": "5. What questions will you ask Management and the QP Panel?",
+"ctx": [
+"2. What assumptions require further scrutiny?",
+"3. What additional work would you recommend?",
+"4. If this estimate is publicly disclosed today, what is the most likely reason it could require",
+"revision in the future?"
+]
+},
+{
+"id": "a35d012f03",
+"doc": "pdf_silverpeakresourceestima",
+"title": "Activity: Silver Peak Resource Estimate Review",
+"page": 1,
+"sec": "Your Task",
+"q": "What assumptions drive the differences between the estimates?",
+"line": "What assumptions drive the differences between the estimates?",
+"ctx": [
+"•",
+"•",
+"•",
+"•"
+]
+},
+{
+"id": "9254f510ac",
+"doc": "pdf_silverpeakresourceestima",
+"title": "Activity: Silver Peak Resource Estimate Review",
+"page": 1,
+"sec": "Your Task",
+"q": "What are the strengths and weaknesses of each approach?",
+"line": "What are the strengths and weaknesses of each approach?",
+"ctx": [
+"•",
+"•",
+"•",
+"What assumptions drive the differences between the estimates?"
+]
+},
+{
+"id": "6f542f9a1a",
+"doc": "pdf_silverpeakresourceestima",
+"title": "Activity: Silver Peak Resource Estimate Review",
+"page": 1,
+"sec": "Your Task",
+"q": "Which estimate appears most defensible?",
+"line": "Which estimate appears most defensible?",
+"ctx": [
+"•",
+"•",
+"What assumptions drive the differences between the estimates?",
+"What are the strengths and weaknesses of each approach?"
+]
+},
+{
+"id": "4e4184892d",
+"doc": "pdf_silverpeakresourceestima",
+"title": "Activity: Silver Peak Resource Estimate Review",
+"page": 1,
+"sec": "Your Task",
+"q": "What additional information would you request before making a final decision?",
+"line": "What additional information would you request before making a final decision?",
+"ctx": [
+"•",
+"What assumptions drive the differences between the estimates?",
+"What are the strengths and weaknesses of each approach?",
+"Which estimate appears most defensible?"
+]
+},
+{
+"id": "ea992aa257",
+"doc": "pdf_silverpeakresourceestima",
+"title": "Activity: Silver Peak Resource Estimate Review",
+"page": 1,
+"sec": "Your Task",
+"q": "Which estimate would you support as the Qualified Person (QP)?",
+"line": "Which estimate would you support as the Qualified Person (QP)?",
+"ctx": [
+"What assumptions drive the differences between the estimates?",
+"What are the strengths and weaknesses of each approach?",
+"Which estimate appears most defensible?",
+"What additional information would you request before making a final decision?"
+]
+},
+{
+"id": "f83d8c6f38",
+"doc": "pdf_silverpeakworksheet",
+"title": "Activity: Silver Peak Worksheet",
+"page": 1,
+"sec": "3. Estimate B reports a larger Measured and Indicated Resource.",
+"q": "What technical decisions most likely contributed to that outcome?",
+"line": "What technical decisions most likely contributed to that outcome?",
+"ctx": [
+"Explain your reasoning.",
+"Explain why."
+]
+},
+{
+"id": "6aee248cbc",
+"doc": "pdf_silverpeakworksheet",
+"title": "Activity: Silver Peak Worksheet",
+"page": 1,
+"sec": "4. Estimate A appears more conservative.",
+"q": "What evidence supports this conclusion?",
+"line": "What evidence supports this conclusion?",
+"ctx": [
+"Explain your reasoning.",
+"Explain why.",
+"What technical decisions most likely contributed to that outcome?"
+]
+},
+{
+"id": "eb88ad8d1e",
+"doc": "pdf_silverpeakworksheet",
+"title": "Activity: Silver Peak Worksheet",
+"page": 2,
+"sec": "8. Which estimate would management likely prefer if the company plans to begin",
+"q": "a PFS next year?",
+"line": "a PFS next year?",
+"ctx": []
+},
+{
+"id": "c467845b31",
+"doc": "pdf_silverpeakworksheet",
+"title": "Activity: Silver Peak Worksheet",
+"page": 3,
+"sec": "13. If the two estimates were produced by consulting firms hired by the same",
+"q": "company, would it be acceptable to publicly disclose only the estimate management prefers?",
+"line": "management prefers?",
+"ctx": [
+"estimate?",
+"Provide a technical justification."
+]
+},
+{
+"id": "9aebba9280",
+"doc": "pdf_silverpeakworksheet",
+"title": "Activity: Silver Peak Worksheet",
+"page": 3,
+"sec": "13. If the two estimates were produced by consulting firms hired by the same",
+"q": "Why or Why not?",
+"line": "Why or Why not?",
+"ctx": [
+"Provide a technical justification.",
+"company, would it be acceptable to publicly disclose only the estimate",
+"management prefers?"
+]
+}
+]

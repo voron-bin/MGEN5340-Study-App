@@ -1,0 +1,94 @@
+MGEN 5340 Study Database - changelog
+Versions before 1.0.0, and versions with -beta, are pre-releases.
+
+1.2.0 (2026-12-11)
+- Same as 1.2.0-beta.1, released as stable.
+
+1.2.0-beta.1 (2026-12-11)
+- Section headings in note pages: module notes, lab instructions, activities and
+  the reporting codes now show real headings (found from font size, or the PDF's
+  own outline), with a Contents list at the top of each document. Search results
+  show which section a page covers, and heading words count extra in ranking.
+- AI answers (maroon AI tag): 351 suggested answers to the example and
+  reflection questions in the notes, labs and activities. Each sits under its
+  question as a collapsed "Suggested answer" box with a disclaimer, and is
+  searchable (is:ai to list them, -is:ai to hide them).
+- Shared copy: the student's graded answers, submitted document, discussion
+  posts and grader feedback are lightly reworded by AI and tagged
+  "Generalized (AI)". Scores are unchanged. Names are anonymized (Student,
+  Classmate 1, 2, ...).
+- New start file: open "START HERE - Open Study App.html". The app's files are in
+  the app folder. If the start file is opened from inside the zip, it explains how
+  to extract the zip instead of opening a broken app.
+
+1.1.1 (2026-12-11)
+- Fixed equations in the module notes (Modules 6 to 12). Word stores its
+  equations with scrambled characters, so they came out as stray symbols or
+  went missing; equations stored as pictures were missing entirely. They are
+  now typeset with KaTeX (79 equations and symbols, from hand-checked LaTeX)
+  and are searchable as text.
+
+1.1.0 (2026-12-11)
+- Search by meaning: a "Match" menu on the results list (words, words +
+  meaning, meaning). Uses latent semantic analysis built in the browser, plus a
+  general-English similar-words table. Keyword search falls back to it when no
+  result contains every word. Shows the extra words it matched and related terms.
+- Variogram and kriging playground (Tools): drag samples and the target, see OK,
+  SK and IDW weights, the estimate and kriging variance live; anisotropy, maps of
+  the estimate or kriging variance, and presets (screen effect, clustering, pure
+  nugget, anisotropy, beyond the range).
+- Quiz: spaced review (Leitner boxes, 10 min to 8 days). Due questions come
+  first, "Review due only" button, and a box chart for the current selection.
+- Search order "best match": topic summaries first, formula sheets next, then
+  everything else by relevance ("relevance only" keeps the old order).
+- Highlights can include equations (inline or display).
+- Fixed remaining broken symbols: Symbol-font characters, math-italic letters
+  and words with dropped ligatures (fi, fl, ff) in the PDFs.
+- New logo (isometric ore block) and browser-tab icon.
+
+1.0.0 (2026-12-11)
+- Full release.
+- Bookmarks: star any question, practice question, formula, calculator, PDF page
+  or topic summary. Search is:bookmarked to list them.
+- Highlights: select text in questions, formulas, pages, summaries, submissions
+  or posts and pick a colour; add notes. Search has:highlight.
+- New Saved page lists bookmarks and highlights, with export/import (.json).
+- Fixed about 2,300 broken bullet characters (Symbol-font glyphs) in the SME
+  Guide, Lab 8/9/11 instructions and Module 5/13 notes, and in added files.
+
+0.5.0 (2026-12-10)
+- Equations typeset with KaTeX (bundled, MIT licence, works offline): the whole
+  formula sheet, formulas in the topic summary cards, and the worked solutions
+  of randomized calculation problems.
+- Search still matches formulas as plain text (e.g. "s/√n", "kriging variance").
+- Not changed: equations inside the course PDFs (they do not extract as text)
+  and Canvas question text (already shown with the browser's own math display).
+
+0.4.0 (2026-12-10)
+- New "My files" page: add your own PDF, DOCX, PPTX, TXT, MD, CSV or HTML
+  files. Text is extracted in the browser and searched with everything else
+  (source:mine). Files stay in this browser only; nothing is uploaded.
+- Set modules per file so they appear in topic pages and topic filters.
+- Export/import your files as a .json (text only) to move them or share them.
+- Bundled pdf.js 3.11.174 (Apache 2.0) for PDF text; scanned PDFs without a
+  text layer cannot be searched.
+
+0.3.0 (2026-12-10)
+- New look and search modelled on nogon: results list with preview pane,
+  bold header, light/dark themes, bundled Outfit/Inter/Fira Code fonts.
+- New search engine (engine.js): BM25 ranking, stemming, prefix matching,
+  abbreviations, and query syntax (quotes, -exclude, OR, groups, wildcards,
+  title:, text:, type:, source:, topic:, has:, is:).
+- Added JORC Code 2012, CIM Definition Standards 2014 and SME Guide 2017
+  (May 2021 update), searchable page by page.
+- Two large Module 2 quiz photos stored as JPEG to keep the zip under 25 MB.
+
+0.2.0 (2026-12-10)
+- Floating calculator panel (Alt+C): drag, dock, pop-out, units, course tools, notes.
+- Summary card at the top of each topic page.
+- OCR of the scanned Rickard reading, figures and screenshots.
+- Python notebook added (Module 08 SE formula error flagged).
+
+0.1.0 (2026-12-10)
+- First build: search, browse, missed & feedback, formulas, calculators, quiz,
+  index, and source-file issues.

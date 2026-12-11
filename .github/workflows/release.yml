@@ -1,0 +1,48 @@
+# Builds the shareable zip and publishes it as a GitHub Release.
+# Trigger: push a tag named after the version in app/content.js, e.g. v1.2.0 (or run it by hand from the Actions tab).
+name: Release zip
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version
+        id: v
+        run: |
+          V=$(sed -n "s/^window.APP_VERSION = '\(.*\)';/\1/p" app/content.js)
+          [ -n "$V" ] || { echo "No APP_VERSION in app/content.js"; exit 1; }
+          if [ "${GITHUB_REF_TYPE}" = "tag" ] && [ "${GITHUB_REF_NAME}" != "v$V" ]; then
+            echo "Tag ${GITHUB_REF_NAME} does not match app version v$V"; exit 1; fi
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+      - name: Build zip
+        run: |
+          N=MGEN5340_Study_App_v${{ steps.v.outputs.version }}
+          mkdir -p "dist/$N"
+          cp -r app "dist/$N/app"
+          cp build-scripts/dist_root/* "dist/$N/"
+          (cd dist && zip -qr -9 -X "$N.zip" "$N")
+          ls -l dist/*.zip
+      - name: Release notes from CHANGELOG
+        run: |
+          V=${{ steps.v.outputs.version }}; BASE=${V%%-*}
+          awk -v base="$BASE" '
+            /^[0-9]+\.[0-9]+\.[0-9]+/ { if (seen && index($1, base) != 1) exit; seen=1 }
+            seen' app/CHANGELOG.txt > notes.md
+          cat notes.md
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=${{ steps.v.outputs.version }}
+          PRE=""; case "$V" in *-*) PRE="--prerelease";; esac
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" dist/*.zip --clobber
+          else
+            gh release create "v$V" dist/*.zip --title "v$V" --notes-file notes.md $PRE --target "$GITHUB_SHA"
+          fi

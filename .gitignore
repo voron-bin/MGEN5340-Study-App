@@ -1,0 +1,11 @@
+# Original (un-reworded) student work and real names: keep out of the repository.
+build-scripts/ai/student_src.json
+build_items.json
+build_*.json
+# Build output
+dist/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

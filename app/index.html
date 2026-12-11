@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MGEN 5340 Study Database</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2028%2028%22%3E%3Cg%20stroke%3D%22%232b2b2b%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%202%2026%208.5%2014%2015%202%208.5Z%22%20fill%3D%22%23c0a050%22/%3E%3Cpath%20d%3D%22M2%208.5%2014%2015V27L2%2020.5Z%22%20fill%3D%22%232478ab%22/%3E%3Cpath%20d%3D%22M26%208.5%2014%2015V27L26%2020.5Z%22%20fill%3D%22%23c06070%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="lib/katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top">
+<header class="site">
+  <a class="brand" href="#search" title="Search home"><svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><path class="lt" d="M14 2 26 8.5 14 15 2 8.5Z"/><path class="ll" d="M2 8.5 14 15V27L2 20.5Z"/><path class="lr" d="M26 8.5 14 15V27L26 20.5Z"/><path class="lx" d="M8 5.2 20 11.8M20 5.2 8 11.8"/></svg><span class="wordmark">MGEN 5340</span><span class="tag">Mineral Evaluation</span></a>
+  <nav id="nav" aria-label="Primary">
+    <a href="#search" data-v="search" style="--nav-color:var(--n-cyan)">Search</a>
+    <a href="#browse" data-v="browse" style="--nav-color:var(--n-indigo)">Browse</a>
+    <a href="#missed" data-v="missed" style="--nav-color:var(--n-rose)">Missed</a>
+    <a href="#formulas" data-v="formulas" style="--nav-color:var(--n-teal)">Formulas</a>
+    <a href="#calc" data-v="calc" style="--nav-color:var(--n-coral)">Tools</a>
+    <a href="#quiz" data-v="quiz" style="--nav-color:var(--n-lime)">Quiz</a>
+    <a href="#index" data-v="index" style="--nav-color:var(--n-amber)">Index</a>
+    <a href="#saved" data-v="saved" style="--nav-color:var(--n-amber)">Saved</a>
+    <a href="#mine" data-v="mine" style="--nav-color:var(--n-coral)">My files</a>
+    <a href="#about" data-v="about" style="--nav-color:var(--n-indigo)">About</a>
+  </nav>
+  <div class="hbtns">
+    <button id="calcbtn" title="Calculator: works on top of any page (Alt+C)">Calculator</button>
+    <button id="dark" title="Toggle dark mode" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+<div class="searchbar">
+  <svg class="sicon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>
+  <input id="q" type="search" placeholder="Search everything... ( / to focus )" autocomplete="off" spellcheck="false" aria-label="Search">
+  <button id="qclear" title="Clear search (Esc)" aria-label="Clear search" hidden>&times;</button>
+</div>
+</div>
+<main id="view"><p>Loading…</p></main>
+<noscript>This app needs JavaScript enabled.</noscript>
+<script src="lib/katex/katex.min.js"></script>
+<script src="lib/katex/auto-render.min.js"></script>
+<script src="data.js"></script>
+<script src="ai.js"></script>
+<script src="bank.js"></script>
+<script src="mathlib.js"></script>
+<script src="playground.js"></script>
+<script src="content.js"></script>
+<script src="summaries.js"></script>
+<script src="calcpanel.js"></script>
+<script src="engine.js"></script>
+<script src="semx.js"></script>
+<script src="semantic.js"></script>
+<script src="mine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
