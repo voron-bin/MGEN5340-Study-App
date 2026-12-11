@@ -78,3 +78,10 @@ AI content (labels in the app)
 - "Generalized (AI)" tag: the student's graded work and grader feedback, lightly
   reworded and anonymized by AI for sharing. Scores are unchanged.
 - Document pages now show section headings and a Contents list.
+
+Credits
+- Inspired by Nogon (formerly Hister) by asciimoo: https://github.com/asciimoo/nogon
+  The look, the results-with-preview layout and the search query language are
+  modelled on Nogon, reimplemented for this offline app (no Nogon code used).
+- KaTeX (MIT), pdf.js (Apache-2.0), fonts Outfit, Inter and Fira Code (SIL OFL),
+  model2vec (MIT) and wordfreq (CC BY-SA 4.0) for the search-by-meaning word table.

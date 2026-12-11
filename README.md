@@ -30,4 +30,10 @@ Needs the source material folder and the original-work dump (`build-scripts/ai/s
 - Maroon **AI** tag: answers written by AI (Claude), not by the instructor.
 - **Generalized (AI)** tag: the student's graded work and grader feedback, lightly reworded and anonymized by AI.
 
+## Credits
+- **Inspired by [Nogon](https://github.com/asciimoo/nogon)** (formerly Hister) by asciimoo, "your own search engine". The look, the results-with-preview layout and the search query language of this app are modelled on Nogon. They were reimplemented from scratch for this offline app, and no Nogon code is used. Nogon is AGPL-3.0 licensed; go check it out.
+- Bundled libraries: [KaTeX](https://katex.org) (MIT), [pdf.js](https://mozilla.github.io/pdf.js/) (Apache-2.0), fonts Outfit, Inter and Fira Code (SIL OFL).
+- Search by meaning uses a word table built offline with [model2vec](https://github.com/MinishLab/model2vec) (MIT) and [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0).
+- Built with heavy use of Claude (Anthropic).
+
 Private repository: it contains course material (instructor PDFs, reporting codes). Share the release zip, not the repository.
