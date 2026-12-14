@@ -10,12 +10,7 @@
 <style>body{margin:0}</style>
 </head>
 <body>
-<script>
-// Same theme rule as app.js: paper if chosen, or if "auto" and the system is in light mode.
-function applyTheme(){ let t = 'auto'; try{ t = JSON.parse(localStorage.getItem('mgen5340.theme')) || 'auto'; }catch(e){}
-  document.documentElement.classList.toggle('paper', t === 'paper' || (t === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)); }
-applyTheme(); matchMedia('(prefers-color-scheme: light)').addEventListener('change', applyTheme); addEventListener('storage', applyTheme);
-</script>
+<script src="theme.js"></script>
 <script src="mathlib.js"></script>
 <script src="content.js"></script>
 <script src="calcpanel.js"></script>

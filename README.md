@@ -24,7 +24,7 @@ Since 1.3.0 the app uses **Voronezh**, Boris's design scheme. Three pieces, load
 
 1. **`app/voronezh.css`** holds the tokens only: `@font-face` rules and CSS variables such as `--bg-ground`, `--ink`, `--rust`, `--shadow-hard`. Night values sit on `:root`; paper values override them when `<html>` has the class `paper`. It is generated from the design system's `tokens.json`, so to change a colour, change it there and regenerate (or edit this one file). Nothing else in the app has a hex colour.
 2. **The bridge** at the top of `app/style.css` points the short names the rest of that file uses (`--bg`, `--panel`, `--accent`, `--n-cyan` ...) at Voronezh tokens. Rules use `--accent` for rust fills and `--link` for rust text, because plain rust is too dark to read as text on night grounds.
-3. **The theme switch** is a few lines at the top of `app/app.js` (`applyTheme`): it reads `mgen5340.theme` (`auto`, `night` or `paper`) and toggles the `paper` class. `calc.html` repeats them.
+3. **The theme switch** is `app/theme.js`, loaded in `<head>` of `index.html` and `calc.html` so the right palette is there before the page draws. It reads `mgen5340.theme` (`auto`, `night` or `paper`) and toggles the `paper` class; the header button calls `cycleTheme()`. Izuch uses the same file.
 
 Rules worth knowing before editing: the pixel face (`--f-display`) is only used at 16, 32 or 48px and never for long text; text colours are `--ink`, `--muted` or a `-text` token; objects you can press or that are selected carry a hard offset shadow (`--shadow-hard-xs/sm`, `--shadow-hard`, `--shadow-float`).
 
