@@ -27,20 +27,8 @@ const LS = {
   get(k, d){ try { return JSON.parse(localStorage.getItem('mgen5340.' + k)) ?? d; } catch(e){ return d; } },
   set(k, v){ try { localStorage.setItem('mgen5340.' + k, JSON.stringify(v)); } catch(e){} }
 };
-// ---------- theme: auto / night / paper ----------
-// Voronezh has two palettes: night (the default, on :root in voronezh.css) and paper
-// (applied by the class "paper" on <html>). "auto" follows the system light/dark setting.
-// The choice is saved as mgen5340.theme. calc.html repeats the same few lines.
-const THEMES = ['auto', 'night', 'paper'];
-const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
-function applyTheme(){
-  const t = LS.get('theme', 'auto');
-  const paper = t === 'paper' || (t === 'auto' && lightQuery.matches);
-  document.documentElement.classList.toggle('paper', paper);
-  const btn = document.getElementById('theme');
-  if (btn) btn.textContent = t[0].toUpperCase() + t.slice(1);
-}
-lightQuery.addEventListener('change', applyTheme);
+// Theme (auto / night / paper) lives in theme.js, loaded in <head> so the page never
+// flashes the wrong palette. Here we only label the button, which exists now.
 applyTheme();
 
 // ---------- bookmarks & highlights (stored in this browser) ----------
@@ -1005,7 +993,7 @@ $('#q').addEventListener('input', syncClr);
 qclr.onclick = () => { $('#q').value = ''; searchState.q = ''; syncClr(); if (!location.hash.startsWith('#search') && location.hash !== '') location.hash = '#search'; else runSearch(); $('#q').focus(); };
 $('#q').addEventListener('keydown', e => { if (e.key === 'Enter'){ searchState.q = e.target.value; if (!location.hash.startsWith('#search')) location.hash = '#search'; else runSearch(); } if (e.key === 'Escape'){ e.target.value = ''; searchState.q = ''; qclr.hidden = true; runSearch(); } });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)){ e.preventDefault(); $('#q').focus(); $('#q').select(); } });
-$('#theme').onclick = () => { const t = LS.get('theme', 'auto'); LS.set('theme', THEMES[(THEMES.indexOf(t) + 1) % THEMES.length]); applyTheme(); };
+$('#theme').onclick = cycleTheme;
 if (window.calcPanel){
   calcPanel.init(false);
   $('#calcbtn').onclick = () => calcPanel.toggle();

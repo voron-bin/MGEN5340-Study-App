@@ -1,6 +1,6 @@
 MGEN 5340 Mineral Evaluation - Study Database
 ==============================================
-Version 1.3.0. See CHANGELOG.txt.
+Version 1.3.1. See CHANGELOG.txt.
 
 How to open
 1. Unzip the whole folder (do not open anything from inside the zip).
