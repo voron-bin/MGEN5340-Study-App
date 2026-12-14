@@ -1,4 +1,4 @@
-window.APP_VERSION = '1.2.0';
+window.APP_VERSION = '1.3.0';
 // ---------- Formula sheet ----------
 window.FORMULAS = [
 {id:'f-ore',t:[1],title:'Ore economics: recovered metal, revenue per tonne, is it ore?',html:String.raw`

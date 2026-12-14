@@ -27,7 +27,21 @@ const LS = {
   get(k, d){ try { return JSON.parse(localStorage.getItem('mgen5340.' + k)) ?? d; } catch(e){ return d; } },
   set(k, v){ try { localStorage.setItem('mgen5340.' + k, JSON.stringify(v)); } catch(e){} }
 };
-if (LS.get('dark', false)) document.documentElement.classList.add('dark');
+// ---------- theme: auto / night / paper ----------
+// Voronezh has two palettes: night (the default, on :root in voronezh.css) and paper
+// (applied by the class "paper" on <html>). "auto" follows the system light/dark setting.
+// The choice is saved as mgen5340.theme. calc.html repeats the same few lines.
+const THEMES = ['auto', 'night', 'paper'];
+const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
+function applyTheme(){
+  const t = LS.get('theme', 'auto');
+  const paper = t === 'paper' || (t === 'auto' && lightQuery.matches);
+  document.documentElement.classList.toggle('paper', paper);
+  const btn = document.getElementById('theme');
+  if (btn) btn.textContent = t[0].toUpperCase() + t.slice(1);
+}
+lightQuery.addEventListener('change', applyTheme);
+applyTheme();
 
 // ---------- bookmarks & highlights (stored in this browser) ----------
 const MARKS = { bm: () => LS.get('bookmarks', {}), setBm: v => LS.set('bookmarks', v), hl: () => LS.get('highlights', []), setHl: v => LS.set('highlights', v) };
@@ -763,7 +777,8 @@ function viewAbout(){
   <h3>AI-written and AI-reworded content</h3><ul><li>${AITAG} <b>AI answers</b> (${AIX.length}): answers to the example and reflection questions in the module notes, lab instructions and activities, which the course material leaves unanswered. Written by AI (Claude), not by the instructor, and not graded. They appear under each question (click "Suggested answer") and in search; hide them from results with <a href="#search?q=-is%3Aai">-is:ai</a>. Check them against the notes.</li><li>${GENTAG} <b>Student work</b>: the graded answers, submitted document, discussion posts and grader feedback in this copy are lightly reworded and generalized by AI so the copy can be shared. Meaning, structure and mistakes are kept, so the feedback still makes sense. Scores are unchanged. Names are anonymized (Student, Classmate 1, 2, ...). Classmates' posts are not reworded.</li></ul>
   <h3>Issues found in the source files</h3><ul class="issues">${ISSUES.map(([h, b]) => `<li><b>${esc(h)}.</b> ${b}</li>`).join('')}</ul>
   <h3>Search</h3><p>Ranking uses BM25 (the standard relevance formula in Lucene and Elasticsearch) with stemming, title boosting, prefix completion and course abbreviations. The query language and the results-with-preview layout follow <a href="https://github.com/asciimoo/nogon" target="_blank" rel="noopener">nogon</a>; this app is a separate offline reimplementation and contains none of its code.</p><p><b>Match: meaning</b> uses latent semantic analysis (LSA): a truncated SVD of the term-by-document matrix, built in your browser the first time you use it (under a second; it includes your added files). Words used in similar contexts in the course material end up close together, so a query can find a page that words things differently. A small table built from general-English word embeddings (model2vec potion-base-8M, MIT; word list from wordfreq, CC BY-SA 4.0) adds course words close in meaning to everyday ones (worth → value, mistake → error). It is not an AI model and cannot read questions the way a chatbot can: it works best with a few content words. <b>Words + meaning</b> blends it with the keyword ranking, and plain keyword search falls back to it when no result has every word.</p>${syntaxHelp()}<p class="small">Fonts: Outfit, Inter and Fira Code (SIL Open Font License, see the fonts folder). Equations: KaTeX (MIT). PDF reading for your files: pdf.js (Apache 2.0). Licences are in the lib folder.</p>
-  <h3>Notes</h3><ul><li>Practice-bank questions and randomized problems were written for this app from the course notes, quizzes and labs. They are not instructor questions.</li><li>Answer keys come from Canvas. Where the key shows "Incorrect answer" but full points, Canvas accepted a rounding variant.</li></ul>`, 'About');
+  <h3>Notes</h3><ul><li>Practice-bank questions and randomized problems were written for this app from the course notes, quizzes and labs. They are not instructor questions.</li><li>Answer keys come from Canvas. Where the key shows "Incorrect answer" but full points, Canvas accepted a rounding variant.</li></ul>
+  <h3>Look and fonts</h3><p>The look is Voronezh, Boris's own design scheme: night and paper themes (the button at the top right switches Auto, Night and Paper; Auto follows your system). Fonts: PxPlus IBM VGA 8x14 by VileR, from <a href="https://int10h.org/oldschool-pc-fonts/" target="_blank" rel="noopener">The Ultimate Oldschool PC Font Pack</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; the app ships a subset, which stays under that licence); Iosevka, Iosevka Etoile and Iosevka Slab by Belleve Invis (<a href="https://github.com/be5invis/Iosevka" target="_blank" rel="noopener">SIL OFL 1.1</a>). Licence texts are in the <code>fonts</code> folder.</p>`, 'About');
   $('#resetHist').onclick = e => { e.preventDefault(); if (confirm('Clear practice history?')){ LS.set('hist', {}); alert('Cleared.'); } };
 }
 
@@ -990,7 +1005,7 @@ $('#q').addEventListener('input', syncClr);
 qclr.onclick = () => { $('#q').value = ''; searchState.q = ''; syncClr(); if (!location.hash.startsWith('#search') && location.hash !== '') location.hash = '#search'; else runSearch(); $('#q').focus(); };
 $('#q').addEventListener('keydown', e => { if (e.key === 'Enter'){ searchState.q = e.target.value; if (!location.hash.startsWith('#search')) location.hash = '#search'; else runSearch(); } if (e.key === 'Escape'){ e.target.value = ''; searchState.q = ''; qclr.hidden = true; runSearch(); } });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)){ e.preventDefault(); $('#q').focus(); $('#q').select(); } });
-$('#dark').onclick = () => { const on = document.documentElement.classList.toggle('dark'); LS.set('dark', on); };
+$('#theme').onclick = () => { const t = LS.get('theme', 'auto'); LS.set('theme', THEMES[(THEMES.indexOf(t) + 1) % THEMES.length]); applyTheme(); };
 if (window.calcPanel){
   calcPanel.init(false);
   $('#calcbtn').onclick = () => calcPanel.toggle();

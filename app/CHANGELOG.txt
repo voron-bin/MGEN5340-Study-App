@@ -1,6 +1,21 @@
 MGEN 5340 Study Database - changelog
 Versions before 1.0.0, and versions with -beta, are pre-releases.
 
+1.3.0 (2026-12-14)
+- New look: Voronezh, Boris's design scheme. Night (charcoal) and paper
+  (parchment) themes. The theme button at the top right cycles Auto, Night and
+  Paper; Auto follows the system light/dark setting. An earlier dark-mode
+  choice is not carried over.
+- Fonts: Iosevka Etoile (serif) for all text, Iosevka Slab for code and
+  numbers, PxPlus IBM VGA 8x14 (pixel) for page titles, tabs, labels and
+  badges. Outfit, Inter and Fira Code are removed. Credits in About.
+- Colours: rust is the accent (primary buttons, active chip, selection),
+  ochre for partial credit and highlights, moss for correct, alert red for
+  wrong. Every text colour passes WCAG AA in both themes.
+- Hard offset shadows kept: buttons 3px, cards and panels 4px, the
+  calculator panel 6px, selected rows and chips 2px.
+- No feature changes.
+
 1.2.0 (2026-12-11)
 - Same as 1.2.0-beta.1, released as stable.
 
