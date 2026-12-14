@@ -1,6 +1,6 @@
 MGEN 5340 Mineral Evaluation - Study Database
 ==============================================
-Version 1.2.0. See CHANGELOG.txt.
+Version 1.3.0. See CHANGELOG.txt.
 
 How to open
 1. Unzip the whole folder (do not open anything from inside the zip).
@@ -67,7 +67,8 @@ Files
 - files/notebook  your Python notebook (also viewable as text in Browse)
 - lib/katex       KaTeX 0.16 (MIT), typesets the equations
 - lib/pdfjs       pdf.js 3.11.174 (Apache 2.0), reads text from added PDFs
-- fonts           Outfit, Inter, Fira Code (SIL Open Font License)
+- fonts           Iosevka, Iosevka Etoile, Iosevka Slab (SIL Open Font License)
+                  and PxPlus IBM VGA 8x14 (CC BY-SA 4.0); licence texts inside
 
 Look and query language inspired by nogon (github.com/asciimoo/nogon). No nogon
 code is included; the search engine (engine.js) was written for this app.
@@ -83,5 +84,8 @@ Credits
 - Inspired by Nogon (formerly Hister) by asciimoo: https://github.com/asciimoo/nogon
   The look, the results-with-preview layout and the search query language are
   modelled on Nogon, reimplemented for this offline app (no Nogon code used).
-- KaTeX (MIT), pdf.js (Apache-2.0), fonts Outfit, Inter and Fira Code (SIL OFL),
+- Look: Voronezh, Boris's design scheme. Fonts: PxPlus IBM VGA 8x14 by VileR
+  (int10h.org, CC BY-SA 4.0, subset); Iosevka, Iosevka Etoile and Iosevka Slab
+  by Belleve Invis (SIL OFL 1.1).
+- KaTeX (MIT), pdf.js (Apache-2.0),
   model2vec (MIT) and wordfreq (CC BY-SA 4.0) for the search-by-meaning word table.

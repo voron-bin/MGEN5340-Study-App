@@ -1,0 +1,11 @@
+PxPlus IBM VGA 8x14
+Outline (vector) version by VileR, 2020. From "The Ultimate Oldschool PC Font Pack",
+https://int10h.org/oldschool-pc-fonts/
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+Used in this app as PxPlusIBMVGA8x14.woff2: a subset of the original (Latin,
+Cyrillic, Greek, punctuation, arrows, math operators and box drawing),
+converted to WOFF2. That subset is an adaptation and stays under CC BY-SA 4.0.
+The app's own code is not affected by this licence.

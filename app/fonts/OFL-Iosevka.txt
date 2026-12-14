@@ -1,4 +1,5 @@
-Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+Copyright 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Iosevka, Iosevka Etoile and Iosevka Slab.
+Used in this app as subset WOFF2 files: Iosevka-Regular, IosevkaEtoile-Regular/-Italic/-SemiBold/-Bold, IosevkaSlab-Regular/-Bold.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

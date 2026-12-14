@@ -1,0 +1,93 @@
+/* Voronezh tokens: fonts, colours, spacing, shadows.
+   Generated from the Voronezh design system (tokens.json). Change the palette here,
+   not in style.css: every colour in the app comes from these variables.
+   Night is the default theme (:root). Paper applies when <html> has class="paper". */
+
+@font-face{font-family:'PxPlus IBM VGA 8x14';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/PxPlusIBMVGA8x14.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Etoile';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/IosevkaEtoile-Regular.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Etoile';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/IosevkaEtoile-Italic.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Etoile';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/IosevkaEtoile-SemiBold.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Etoile';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/IosevkaEtoile-Bold.woff2) format('woff2')}
+@font-face{font-family:'Iosevka';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Iosevka-Regular.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Slab';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/IosevkaSlab-Regular.woff2) format('woff2')}
+@font-face{font-family:'Iosevka Slab';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/IosevkaSlab-Bold.woff2) format('woff2')}
+
+/* Night (default) */
+:root{
+  --bg-ground:#1C1917;
+  --bg-surface:#262320;
+  --bg-raised:#2F2B27;
+  --bg-sunken:#141210;
+  --line:#3D3833;
+  --line-strong:#6E757B;
+  --ink:#D6CFC2;
+  --ink-muted:#979285;
+  --ink-faint:#7A7568;
+  --ink-on-accent:#F4EEE4;
+  --rust:#A84826;
+  --rust-text:#D97855;
+  --brick:#7A2E1F;
+  --ochre:#B89650;
+  --ochre-text:#B89650;
+  --steel:#6B7278;
+  --steel-text:#8C9398;
+  --moss:#7A8066;
+  --moss-text:#9BA285;
+  --alert:#C8302E;
+  --alert-text:#DE7270;
+  --ok-bg:#38372F;
+  --bad-bg:#382520;
+  --part-bg:#363025;
+  --mark:rgba(184,150,80,0.26);
+  --focus:var(--rust-text);
+  --shadow-ink:#000000;
+  --font-display:"PxPlus IBM VGA 8x14", "Iosevka", monospace;
+  --font-ui:"Iosevka Etoile", "PT Serif", Georgia, serif;
+  --font-body:"Iosevka Etoile", "PT Serif", Georgia, serif;
+  --font-mono:"Iosevka Slab", "Iosevka", Consolas, monospace;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-6:24px;
+  --space-8:32px;
+  --space-12:48px;
+  --radius-0:0px;
+  --radius-1:2px;
+  --radius-dot:50%;
+  --border-hair:1px;
+  --border-heavy:2px;
+  --border-rule:3px;
+  --shadow-none:none;
+  --shadow-hard-xs:2px 2px 0 var(--shadow-ink);
+  --shadow-hard-sm:3px 3px 0 var(--shadow-ink);
+  --shadow-hard:4px 4px 0 var(--shadow-ink);
+  --shadow-press:inset 0 2px 0 rgba(0,0,0,0.45);
+  --shadow-float:6px 6px 0 var(--shadow-ink);
+  color-scheme:dark;
+}
+
+/* Paper: light theme on parchment */
+.paper{
+  --bg-ground:#EDE3C8;
+  --bg-surface:#F5EEDB;
+  --bg-raised:#FBF7EC;
+  --bg-sunken:var(--bg-ground);
+  --line:#CDC4B2;
+  --line-strong:#6B7278;
+  --ink:#1C1917;
+  --ink-muted:#696459;
+  --ink-faint:#8A8477;
+  --rust-text:#A74726;
+  --ochre-text:#715B2E;
+  --steel-text:#5F656B;
+  --moss-text:#626752;
+  --alert-text:#BD2D2C;
+  --ok-bg:#E6E4D7;
+  --bad-bg:#F5DFD5;
+  --part-bg:#E4D6B7;
+  --mark:rgba(184,150,80,0.34);
+  --shadow-ink:#1C1917;
+  --shadow-press:inset 0 2px 0 rgba(28,25,23,0.18);
+  color-scheme:light;
+}

@@ -1,15 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2028%2028%22%3E%3Cg%20stroke%3D%22%232b2b2b%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%202%2026%208.5%2014%2015%202%208.5Z%22%20fill%3D%22%23c0a050%22/%3E%3Cpath%20d%3D%22M2%208.5%2014%2015V27L2%2020.5Z%22%20fill%3D%22%232478ab%22/%3E%3Cpath%20d%3D%22M26%208.5%2014%2015V27L26%2020.5Z%22%20fill%3D%22%23c06070%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2028%2028%22%3E%3Cg%20stroke%3D%22%231C1917%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%202%2026%208.5%2014%2015%202%208.5Z%22%20fill%3D%22%23B89650%22/%3E%3Cpath%20d%3D%22M2%208.5%2014%2015V27L2%2020.5Z%22%20fill%3D%22%23A84826%22/%3E%3Cpath%20d%3D%22M26%208.5%2014%2015V27L26%2020.5Z%22%20fill%3D%22%236B7278%22/%3E%3C/g%3E%3C/svg%3E">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculator · MGEN 5340</title>
+<link rel="stylesheet" href="voronezh.css">
 <link rel="stylesheet" href="style.css">
 <style>body{margin:0}</style>
 </head>
 <body>
-<script>try{ if (JSON.parse(localStorage.getItem('mgen5340.dark'))) document.documentElement.classList.add('dark'); }catch(e){}</script>
+<script>
+// Same theme rule as app.js: paper if chosen, or if "auto" and the system is in light mode.
+function applyTheme(){ let t = 'auto'; try{ t = JSON.parse(localStorage.getItem('mgen5340.theme')) || 'auto'; }catch(e){}
+  document.documentElement.classList.toggle('paper', t === 'paper' || (t === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)); }
+applyTheme(); matchMedia('(prefers-color-scheme: light)').addEventListener('change', applyTheme); addEventListener('storage', applyTheme);
+</script>
 <script src="mathlib.js"></script>
 <script src="content.js"></script>
 <script src="calcpanel.js"></script>
